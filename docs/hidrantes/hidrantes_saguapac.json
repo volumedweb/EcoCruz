@@ -1,0 +1,7370 @@
+[
+ {
+  "id": 1,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "FINAL PASILLO AAAPANCO (CASI 4OANILLO y AV MARISCAL SANTA CRUZ)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20325045993047,
+   "lat": -17.81490289330503
+  }
+ },
+ {
+  "id": 2,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "C/ 21 DE MAYO ESQ. ASUNCION (COND. COSTA AZUL) LM-1.50",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18476003306356,
+   "lat": -17.77382763012047
+  }
+ },
+ {
+  "id": 4,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. PERIMETRAL AL CRISTO REDENTOR 1 CUADRA ANTES DEL 6",
+  "usoId": "1",
+  "position": {
+   "lng": -63.169754897388586,
+   "lat": -17.732706604397197
+  }
+ },
+ {
+  "id": 5,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "JUNTO AL POZO 53 EN LA ACERA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13927105174751,
+   "lat": -17.71302170431602
+  }
+ },
+ {
+  "id": 6,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "EN EL PARQUE INDUSTRIAL (EN ACERA A 0,50mt LM)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13848977091836,
+   "lat": -17.7551561250724
+  }
+ },
+ {
+  "id": 7,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL AV DIAGONAL 2 CALLE SIN SALIDA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.139019737274715,
+   "lat": -17.75635015291244
+  }
+ },
+ {
+  "id": 8,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL C/DIAGONAL 2 (EN CALLE INTERNA) EN ACERA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13990962532798,
+   "lat": -17.757660347660995
+  }
+ },
+ {
+  "id": 9,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/ DIEGO MATOS Y ENCINAS ESQUINA LORENZO DAVILA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15461355993954,
+   "lat": -17.76715371492484
+  }
+ },
+ {
+  "id": 10,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PASANDO 4",
+  "usoId": "1",
+  "position": {
+   "lng": -63.218009446992625,
+   "lat": -17.797426592938034
+  }
+ },
+ {
+  "id": 11,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/ PEDRO LORENZO ESQ. GUAPILO (PLAZUELA F. VIDAL)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.209217822053816,
+   "lat": -17.787477678824832
+  }
+ },
+ {
+  "id": 12,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. DOBLE VIA A LA GUARDIA PASANDO EL 3F ANILLO EXT. EN YEPFB",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20130911333639,
+   "lat": -17.80541078636652
+  }
+ },
+ {
+  "id": 13,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. LOS MANGALES ENTRE 4º Y 5º ANILLO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.22133323962331,
+   "lat": -17.792673592998483
+  }
+ },
+ {
+  "id": 14,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. SANTOS DUMONT PASANDO EL 6A ANILLO (ESTACION SUR)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18205332412313,
+   "lat": -17.848059660822187
+  }
+ },
+ {
+  "id": 15,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "CALLE BENI FRENTE AL BANCO BISA (ZONA CENTRAL)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18046199418851,
+   "lat": -17.783161660815672
+  }
+ },
+ {
+  "id": 16,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "CALLE LA PAZ frente al SEDUCA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.178142855435205,
+   "lat": -17.78985823436397
+  }
+ },
+ {
+  "id": 18,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. CRISTO EL REDENTOR CASI 6  ANILLO  (BELEN)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16903217892736,
+   "lat": -17.73343503663006
+  }
+ },
+ {
+  "id": 19,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. 3/ ANILLO INTERNO BARRIO VILLA QUEMADA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.203768388228134,
+   "lat": -17.77020126765386
+  }
+ },
+ {
+  "id": 20,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Dr. NAPOLEON GOMES (ZONA LA COSTANERA)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.210382605884696,
+   "lat": -17.7729071201312
+  }
+ },
+ {
+  "id": 21,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. ROCA y CORONADO (Servicios de Caminos)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20138770419576,
+   "lat": -17.785351736344317
+  }
+ },
+ {
+  "id": 22,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle IGMIRI Esq. GUAREY (URBARI)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1986925020654,
+   "lat": -17.79767967354955
+  }
+ },
+ {
+  "id": 23,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle SAIRICA EN ESQ. IGMIRI   (URBARI)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.200490183453404,
+   "lat": -17.79890376441512
+  }
+ },
+ {
+  "id": 24,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "HANGARES AEROPUERTO EL TROMPILLO",
+  "usoId": "2",
+  "position": {
+   "lng": -63.17551161878803,
+   "lat": -17.8022022704804
+  }
+ },
+ {
+  "id": 25,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CARRETERA AL NORTE",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1634823033304,
+   "lat": -17.719359620511543
+  }
+ },
+ {
+  "id": 26,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "LAS PETAS Esq. LUIS DE CASERES",
+  "usoId": "1",
+  "position": {
+   "lng": -63.161733022491255,
+   "lat": -17.7758669134669
+  }
+ },
+ {
+  "id": 27,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Brasil lado de los ferreteros",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15921279024454,
+   "lat": -17.785088568998844
+  }
+ },
+ {
+  "id": 29,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "CALLE CHARCAS ESQ 24 DE SEPTIEMBRE",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18165339699019,
+   "lat": -17.780629409708933
+  }
+ },
+ {
+  "id": 32,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "URUBO COND. PARQUE DEL URUBO junto al pozo JDU-1",
+  "usoId": "1",
+  "position": {
+   "lng": -63.22190451296877,
+   "lat": -17.759072002782734
+  }
+ },
+ {
+  "id": 33,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. 5/ ANILLO y RADIAL 26 (EBAR B1)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18991327790468,
+   "lat": -17.739918307473065
+  }
+ },
+ {
+  "id": 34,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. DIAGONAL 2 (PARQUE INDUSTRIAL)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13792401392537,
+   "lat": -17.75745763184233
+  }
+ },
+ {
+  "id": 35,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. DIAGONAL 2 (PARQUE INDUSTRIAL)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13844825129195,
+   "lat": -17.758323874022974
+  }
+ },
+ {
+  "id": 36,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. NUEVA JERUSALEN, PASANDO EL 4) ANILLO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.183084793694846,
+   "lat": -17.74916537365784
+  }
+ },
+ {
+  "id": 37,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "C/GOB. MARTIN VELA GRANADO Esq. JUAN PEREZ DE ZURITA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1563861252,
+   "lat": -17.759933236200002
+  }
+ },
+ {
+  "id": 38,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "C/LAS PI1AS en la Esq.",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19446370946086,
+   "lat": -17.74386917309781
+  }
+ },
+ {
+  "id": 39,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "C/PASILLO JOSE LINO TORREZ FINAL (PURGA)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17585185425212,
+   "lat": -17.776578033174157
+  }
+ },
+ {
+  "id": 41,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "DIAGONAL III",
+  "usoId": "1",
+  "position": {
+   "lng": -63.143600402400004,
+   "lat": -17.761170905799997
+  }
+ },
+ {
+  "id": 42,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/15 DE DICIEMBRE (A 1 cuadra de la 2 de Agosto y del 6O ANILLO)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14551491140001,
+   "lat": -17.73892564499999
+  }
+ },
+ {
+  "id": 43,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL \"UNIGRAF\"",
+  "usoId": "2",
+  "position": {
+   "lng": -63.14587659699999,
+   "lat": -17.762775622799996
+  }
+ },
+ {
+  "id": 44,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV CARRETERA AL NORTE ANTES DEL 6l ANILLO (Univ. UDI)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16935750075166,
+   "lat": -17.734317680488882
+  }
+ },
+ {
+  "id": 45,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Urb. GRAN PAITITI  Esq. del TANQUE ELEVADO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17832276574802,
+   "lat": -17.558469986313483
+  }
+ },
+ {
+  "id": 46,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Septimo Anillo (Sub Estacion CRE)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.157881063434495,
+   "lat": -17.728270853386814
+  }
+ },
+ {
+  "id": 47,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "7º ANILLO, B/ NUEVA JERUSALEN",
+  "usoId": "1",
+  "position": {
+   "lng": -63.163796009910975,
+   "lat": -17.725471675610404
+  }
+ },
+ {
+  "id": 48,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "7°Anillo Frente a Ingreso Urb. Genesis Esq. Del Super",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16979972381155,
+   "lat": -17.723336830211284
+  }
+ },
+ {
+  "id": 52,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Cristo Refentor Entre 8C y 9i(EMPRESA CONSTRUCTORA SERGUT S.R.L.)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.15890663367644,
+   "lat": -17.70542945793623
+  }
+ },
+ {
+  "id": 53,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "La Chonta Carrtera al Norte",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15961479405556,
+   "lat": -17.7036715713943
+  }
+ },
+ {
+  "id": 54,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "VALTRA Carretera al Norte KM 9",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15979745278916,
+   "lat": -17.69740420160324
+  }
+ },
+ {
+  "id": 55,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Mercado Satelite Norte",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1375240645789,
+   "lat": -17.602782758036675
+  }
+ },
+ {
+  "id": 56,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Satelite Norte Av. Principal Tanque Elevado",
+  "usoId": "1",
+  "position": {
+   "lng": -63.149742049278295,
+   "lat": -17.606118807149688
+  }
+ },
+ {
+  "id": 57,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Mercado 12 de Abril AV. Principal de Satelite Norte",
+  "usoId": "1",
+  "position": {
+   "lng": -63.154450362833394,
+   "lat": -17.606673355680492
+  }
+ },
+ {
+  "id": 58,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Carretera al Norte Satelite Norte",
+  "usoId": "1",
+  "position": {
+   "lng": -63.159225361500006,
+   "lat": -17.607564884600002
+  }
+ },
+ {
+  "id": 59,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "URB. GRAN PAITITI",
+  "usoId": "1",
+  "position": {
+   "lng": -63.185233671736796,
+   "lat": -17.546267273390825
+  }
+ },
+ {
+  "id": 60,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "ZONA NORTE SOBRE PAVIMENTO (INTEGRACION DEL NORTE)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.169068867536005,
+   "lat": -17.590034473804078
+  }
+ },
+ {
+  "id": 61,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Feria Barrio Lindo (SHOPPING CENTER MIAMI)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15271525800646,
+   "lat": -17.78868215262868
+  }
+ },
+ {
+  "id": 62,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/RAQUEL DE GUTIERREZ",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16680959819388,
+   "lat": -17.80967187612717
+  }
+ },
+ {
+  "id": 63,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. Mutualista entre 4E y 5  anillo (CAMBODROMO)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1524393891,
+   "lat": -17.752489156299998
+  }
+ },
+ {
+  "id": 64,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "ALMACENES DE CRE EN EL PARQUE INDUSTRIAL",
+  "usoId": "2",
+  "position": {
+   "lng": -63.1359551977,
+   "lat": -17.771877158900004
+  }
+ },
+ {
+  "id": 65,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "ALMACENES de CRE en el PARQUE INDUSTRIAL",
+  "usoId": "2",
+  "position": {
+   "lng": -63.13584048260001,
+   "lat": -17.7723311482
+  }
+ },
+ {
+  "id": 66,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "ALMACENES de CRE en el PARQUE INDUSTRIAL",
+  "usoId": "2",
+  "position": {
+   "lng": -63.13632462607312,
+   "lat": -17.77283120249922
+  }
+ },
+ {
+  "id": 67,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "49 ANILLO y C/Dr. JAIME ROMAN",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19753899642532,
+   "lat": -17.755818555098404
+  }
+ },
+ {
+  "id": 68,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL C/PERIMETRAL INTERNA VIA FERREA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13528757689738,
+   "lat": -17.761976198755672
+  }
+ },
+ {
+  "id": 69,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "SEXTO ANILLO C/1L TRANSVERSAL NORTE",
+  "usoId": "2",
+  "position": {
+   "lng": -63.13343384602442,
+   "lat": -17.7492732086639
+  }
+ },
+ {
+  "id": 70,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. EL TROMPILLO,  2º ANILLO, SUPERMERCADO FIDALGA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1835576009505,
+   "lat": -17.800568479126273
+  }
+ },
+ {
+  "id": 71,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/Gabriel Rene Moreno Esq Diego de Mendoza (Fidalga) PLAZUELA BLACUT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18027595623563,
+   "lat": -17.79358183366184
+  }
+ },
+ {
+  "id": 72,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL (Almacenes de  DISMAC)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14096008029204,
+   "lat": -17.76369390672165
+  }
+ },
+ {
+  "id": 73,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL (Almacenes de  DISMAC)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14170357521827,
+   "lat": -17.7639422240129
+  }
+ },
+ {
+  "id": 74,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "4º ANILLO y C/ R. DE UGALDE, ZONA AV. MUTUALISTA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15409135566145,
+   "lat": -17.757863389013842
+  }
+ },
+ {
+  "id": 75,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "RADIAL 19 AV. EL PALMAR Esq OKINAWA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.209484656914,
+   "lat": -17.790598197897776
+  }
+ },
+ {
+  "id": 76,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/LAS PALMAS y PASAJE BILBAO (Entrada Principal Country Club las Palmas)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20702161348969,
+   "lat": -17.803047891342768
+  }
+ },
+ {
+  "id": 77,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "RADIAL 17 ½ PASANDO 4° ANILLO CALLE  JUPITER S/S",
+  "usoId": "1",
+  "position": {
+   "lng": -63.21734661699709,
+   "lat": -17.80871607806909
+  }
+ },
+ {
+  "id": 78,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/Salta esq. C/Yacuiba",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18277125513381,
+   "lat": -17.810340042255916
+  }
+ },
+ {
+  "id": 79,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/CASTILLA Frente al COLG. SANTO TOMAS DE AQUINO (VINTAGE)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.203027030157294,
+   "lat": -17.800911107239443
+  }
+ },
+ {
+  "id": 80,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. Dr. Roque Aguilera 3G Anillo Diagonal C/IGMIRI (VINTAGE BOLIVIANA)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.2024693752166,
+   "lat": -17.799162282797877
+  }
+ },
+ {
+  "id": 81,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV GRIGOTA 2 Cuadras antes del 6  Anillo(COND SAN FRANCISCO)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.21923070848136,
+   "lat": -17.81858247861163
+  }
+ },
+ {
+  "id": 82,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "AV SAN MARTIN ENTRE 3a Y 4  ANILLO C/LAS VIOLETAS Edif ARCUS",
+  "usoId": "1",
+  "position": {
+   "lng": -63.200459294431944,
+   "lat": -17.76008235046953
+  }
+ },
+ {
+  "id": 83,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. EL PALMAR RADIAL 19 E/ 3º y 4º ANILLO (PARQUE LOS MANGALES)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.212359970805004,
+   "lat": -17.79125907053637
+  }
+ },
+ {
+  "id": 84,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. HILANDERIA (OBRAS PUBLICAS G.M.S.C.)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.21620494317623,
+   "lat": -17.802074724308383
+  }
+ },
+ {
+  "id": 85,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "EQUIPETROL C/K ESTE Esq. Pje. JUAN COLL (HOTEL CAMINO REAL)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19928468693056,
+   "lat": -17.756702198278607
+  }
+ },
+ {
+  "id": 86,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "MERCADITO EL TRIUNFO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.154919686317186,
+   "lat": -17.861234668369484
+  }
+ },
+ {
+  "id": 87,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "VIA FERREA Frente barrio VIRGEN DE LUJAN (Empacar)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.133856159500006,
+   "lat": -17.754817773400003
+  }
+ },
+ {
+  "id": 88,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "VIA FERREA Frente barrio VIRGEN DE LUJAN (Empacar)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.13492269779999,
+   "lat": -17.753626720600003
+  }
+ },
+ {
+  "id": 89,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "VIA FERREA Frente barrio VIRGEN DE LUJAN (Empacar)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.13283878889205,
+   "lat": -17.75234842524369
+  }
+ },
+ {
+  "id": 90,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "VIA FERREA Frente barrio VIRGEN DE LUJAN (Empacar)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.132603535640975,
+   "lat": -17.753139841673438
+  }
+ },
+ {
+  "id": 91,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "VIA FERREA Frente barrio VIRGEN DE LUJAN (Empacar)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.131356931261855,
+   "lat": -17.753391969692025
+  }
+ },
+ {
+  "id": 92,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. CRISTO EL REDENTOR CASI 4° ANILLO (HOMCENTER)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.175694265805184,
+   "lat": -17.751466061535954
+  }
+ },
+ {
+  "id": 93,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "AV. JAPON ENTRE BENI Y ALEMANA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.170647888152736,
+   "lat": -17.758635539235424
+  }
+ },
+ {
+  "id": 94,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. ESTE 2",
+  "usoId": "2",
+  "position": {
+   "lng": -63.132181859248874,
+   "lat": -17.772011425521395
+  }
+ },
+ {
+  "id": 95,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. ESTE 2 (BATEBOL) DIAGONAL ALMACENES DE CRE",
+  "usoId": "2",
+  "position": {
+   "lng": -63.14111088013909,
+   "lat": -17.775095485284083
+  }
+ },
+ {
+  "id": 96,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. ESTE 2 ESQUINA DIAGONAL 2",
+  "usoId": "2",
+  "position": {
+   "lng": -63.1421524523,
+   "lat": -17.7753859392
+  }
+ },
+ {
+  "id": 97,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Japon (3° Anillo Ext) entre Paragua y Mutualista (HOSPITAL OBRERO)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1568224135,
+   "lat": -17.767282755899995
+  }
+ },
+ {
+  "id": 98,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Equipamiento Distrital Nueva Feria (ACRONAL)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15342319150761,
+   "lat": -17.789043151445608
+  }
+ },
+ {
+  "id": 99,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Parque Industrial  Via Ferrea (ALTRASER S.A.)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13512554291019,
+   "lat": -17.759761794556216
+  }
+ },
+ {
+  "id": 100,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/Transversal 5 Esq Diagonal 3 TORTA DOLLY",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14465824239424,
+   "lat": -17.771067184409237
+  }
+ },
+ {
+  "id": 101,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Parque Industrial  (EMPACAR)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.1342100317688,
+   "lat": -17.752599906888232
+  }
+ },
+ {
+  "id": 102,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "EMPACAR (Parque Industrial) Via Ferrea",
+  "usoId": "2",
+  "position": {
+   "lng": -63.1346744457455,
+   "lat": -17.753284642806495
+  }
+ },
+ {
+  "id": 103,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Guapay Esq. Dpto. Pando (Salon Velatorio LAS MISIONES)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16434120535079,
+   "lat": -17.777773351949442
+  }
+ },
+ {
+  "id": 104,
+  "uso": "Privado",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Av Cristo Redentor (Cond. Sevilla Norte II)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.15765843196966,
+   "lat": -17.694971230184333
+  }
+ },
+ {
+  "id": 105,
+  "uso": "Privado",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Av Cristo Redentor (Cond. Sevilla Norte II)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.158287878666194,
+   "lat": -17.69497887764975
+  }
+ },
+ {
+  "id": 106,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "EMPACAR (Parque Industrial) Via Ferrea",
+  "usoId": "2",
+  "position": {
+   "lng": -63.13339001962536,
+   "lat": -17.754050487420788
+  }
+ },
+ {
+  "id": 107,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "EMPACAR (Parque Industrial) Via Ferrea",
+  "usoId": "2",
+  "position": {
+   "lng": -63.132943748143255,
+   "lat": -17.75328864386102
+  }
+ },
+ {
+  "id": 108,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Cristo Redentor Esq. C/Guido Dechazal (Multicenter y Saci)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17644414309541,
+   "lat": -17.7518058556425
+  }
+ },
+ {
+  "id": 109,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Parque Industrial Diagonal 3  (UNIGRAF)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.14517495313363,
+   "lat": -17.76316225168604
+  }
+ },
+ {
+  "id": 110,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/Perimetral Interna Esq. Diagonal 1 BATEBOL",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1446171136,
+   "lat": -17.757020941900002
+  }
+ },
+ {
+  "id": 111,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Monse2or Ribero Esq. C/Diego Orbigny (FARMACOR)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1820534296,
+   "lat": -17.773643995200008
+  }
+ },
+ {
+  "id": 112,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Cristo Redentor km 3 (Comercial Norte)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1727701314,
+   "lat": -17.744018338499995
+  }
+ },
+ {
+  "id": 113,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Leigue Castedo y 4  Anillo (Bienes Raices ITC TROPICAL)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.2006483321245,
+   "lat": -17.76043058901835
+  }
+ },
+ {
+  "id": 114,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. TROMPILLO 2e Anillo Esq Alto de la Alianza (HILLER S.A.)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18424684348423,
+   "lat": -17.800170436495772
+  }
+ },
+ {
+  "id": 115,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. DIAGONAL 2(Muebles Hurtado)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.14271063320133,
+   "lat": -17.77236559234476
+  }
+ },
+ {
+  "id": 116,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Pasaje 24 de Septiembre (funciona como tapon y sirve de purga)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18136212587609,
+   "lat": -17.7753556437249
+  }
+ },
+ {
+  "id": 118,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Equipetrol C/Enrique Finot Esq. Cordova",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19704616709568,
+   "lat": -17.76694949836179
+  }
+ },
+ {
+  "id": 119,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/Tte. Juan H. Rivero # 291 y 2C Anillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16542476057682,
+   "lat": -17.789286464056712
+  }
+ },
+ {
+  "id": 120,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Parque Industrial GRAMAR Ltd",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14582545390001,
+   "lat": -17.752509351599997
+  }
+ },
+ {
+  "id": 121,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. BENI Cond. Gardenia Frente a Parque LOS MANGALES",
+  "usoId": "1",
+  "position": {
+   "lng": -63.168531898400424,
+   "lat": -17.748529691356318
+  }
+ },
+ {
+  "id": 122,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "EBAR  Juan Pablo II Av. Santa Rosa",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17591014904616,
+   "lat": -17.729740535581215
+  }
+ },
+ {
+  "id": 124,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/LA PAZ  (Junto al edificio de la Direccion de Educacion)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17808072956555,
+   "lat": -17.78979113142532
+  }
+ },
+ {
+  "id": 125,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Cochabamba Torres CAINCO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.176936748780506,
+   "lat": -17.79055990684017
+  }
+ },
+ {
+  "id": 126,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV/PERIMETRAL EXTERNA PARQUE INDUSTRIAL",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13375391388485,
+   "lat": -17.75600602148352
+  }
+ },
+ {
+  "id": 127,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "B/Las Cabañas del Rio Pirai",
+  "usoId": "1",
+  "position": {
+   "lng": -63.224272307849944,
+   "lat": -17.77949932112109
+  }
+ },
+ {
+  "id": 128,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Doble Via a La Guardia Entre 5N y 6R Anillo (Cond. San Francisco)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.21794075048643,
+   "lat": -17.820182822270038
+  }
+ },
+ {
+  "id": 129,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/Diagonal 5",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14693710630001,
+   "lat": -17.751362459199996
+  }
+ },
+ {
+  "id": 130,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "3T Anillo Int. ET-03 Mz-3B (FERROTODO)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16514636803849,
+   "lat": -17.76167264563482
+  }
+ },
+ {
+  "id": 132,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "DIAGONAL 3",
+  "usoId": "1",
+  "position": {
+   "lng": -63.145109185676,
+   "lat": -17.7701157837059
+  }
+ },
+ {
+  "id": 133,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/Diagonal 4",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14702859225294,
+   "lat": -17.75716806286868
+  }
+ },
+ {
+  "id": 134,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/Perimetral Interna Esq. Diagonal 5",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14875084315781,
+   "lat": -17.754752502058846
+  }
+ },
+ {
+  "id": 135,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/Peatonal",
+  "usoId": "2",
+  "position": {
+   "lng": -63.14889726461414,
+   "lat": -17.758143015405032
+  }
+ },
+ {
+  "id": 136,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Oficina Entel Av. Cristo Redentor pasando el Cuarto Anillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17421430141959,
+   "lat": -17.74668820626314
+  }
+ },
+ {
+  "id": 137,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Cond. LA CASONA y 2r Anillo Frente al colegio la Salle",
+  "usoId": "1",
+  "position": {
+   "lng": -63.186176516408516,
+   "lat": -17.77146993425617
+  }
+ },
+ {
+  "id": 139,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Cond. SEVILLA  y 4N Anillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.165046901508916,
+   "lat": -17.814292849263946
+  }
+ },
+ {
+  "id": 140,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. MIGUEL DE CERVANTES (MERCADO NUEVO B/LAS AMERICA)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19932230702979,
+   "lat": -17.854957630716655
+  }
+ },
+ {
+  "id": 141,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "TRANSVERSAL 5 a Media Cuadra del 4U Anillo (BELEN)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1458264873263,
+   "lat": -17.771308894831208
+  }
+ },
+ {
+  "id": 142,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. GUAPAY y AV PAUSERNA (Canal Cotoca entre 2M y 3A Anillo)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1596916211,
+   "lat": -17.777516163800005
+  }
+ },
+ {
+  "id": 143,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL MZ-4 (batebol)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14533991690001,
+   "lat": -17.7753977715
+  }
+ },
+ {
+  "id": 144,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Sobre 40 Aillo 1   cuadra antes de llegar a la Av Mutualista",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15159181349736,
+   "lat": -17.76001065920987
+  }
+ },
+ {
+  "id": 146,
+  "uso": "Privado",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Camino a PORONGO  Urb. MIRAGE (URUBO)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.2330681776447,
+   "lat": -17.76295407550365
+  }
+ },
+ {
+  "id": 147,
+  "uso": "Privado",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Camino a PORONGO  Urb. MIRAGE URUBO",
+  "usoId": "2",
+  "position": {
+   "lng": -63.23323927765327,
+   "lat": -17.76409862663778
+  }
+ },
+ {
+  "id": 151,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "4° Anillo y C/ Dr. Viador Pinto (Hotel Camino Real) EQUIPETROL",
+  "usoId": "1",
+  "position": {
+   "lng": -63.198712898730925,
+   "lat": -17.75531930865714
+  }
+ },
+ {
+  "id": 152,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "4IAnillo y PI a 6",
+  "usoId": "1",
+  "position": {
+   "lng": -63.146913175888386,
+   "lat": -17.770534785500587
+  }
+ },
+ {
+  "id": 154,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "4º ANILLO RADIAL 15 FINAL, FRENTE VILLA OLIMPICA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18936821933527,
+   "lat": -17.821390824387972
+  }
+ },
+ {
+  "id": 155,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Mercado Santa Rosa (Zona Alto San Pedro)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.189224148949016,
+   "lat": -17.811229152277047
+  }
+ },
+ {
+  "id": 156,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "4º ANILLO C/ ANGEL MARIANO Z., ENTRANDO UNA CUADRA, FRENTE AL AREA VERDE",
+  "usoId": "1",
+  "position": {
+   "lng": -63.21462579884358,
+   "lat": -17.79463829495316
+  }
+ },
+ {
+  "id": 158,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Ingreso a las Cabaras del Rio Piray",
+  "usoId": "1",
+  "position": {
+   "lng": -63.224587793790704,
+   "lat": -17.786118187797783
+  }
+ },
+ {
+  "id": 159,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/TRANSVERSAL  2 PARQUE INDUSTRIAL",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14650983280001,
+   "lat": -17.767340408200003
+  }
+ },
+ {
+  "id": 160,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. BANZER PASANDO EL 5  ANILLO JUNTO A COSPHUL",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17042937792906,
+   "lat": -17.737033737572133
+  }
+ },
+ {
+  "id": 161,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Ciudad Jardin",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17393444333108,
+   "lat": -17.73332381528044
+  }
+ },
+ {
+  "id": 162,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Esquina de la Feria Frente a la Aduana Distrital y Promayor",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15185793977096,
+   "lat": -17.788730092521572
+  }
+ },
+ {
+  "id": 163,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Entrada a la Urb. Jardines del Urubo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.221968541858764,
+   "lat": -17.760651145395503
+  }
+ },
+ {
+  "id": 164,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV CARMELO ORTIZ (Nueva Feria Barrio Lindo)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15202798705914,
+   "lat": -17.79043621646602
+  }
+ },
+ {
+  "id": 165,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CALLE",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13689926030658,
+   "lat": -17.74608456791746
+  }
+ },
+ {
+  "id": 166,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. ROCA y CORONADO (PASANDO INGRESO HOTEL BUGANVILLAS)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.21324331243574,
+   "lat": -17.785623642805433
+  }
+ },
+ {
+  "id": 167,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CALLE IZABEL LA CATOLICA MERC. 7 CALLES",
+  "usoId": "1",
+  "position": {
+   "lng": -63.186032813013576,
+   "lat": -17.78653789697453
+  }
+ },
+ {
+  "id": 168,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/AMBORO (Mercado la Ramada)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.189869428667784,
+   "lat": -17.79430500824139
+  }
+ },
+ {
+  "id": 169,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Amboro Esq. Terebinto al frente",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19014730177201,
+   "lat": -17.794692904759092
+  }
+ },
+ {
+  "id": 170,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Muchiri y Amboro (Comercial 16 de Julio La Ramada)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18953815067803,
+   "lat": -17.794070316292768
+  }
+ },
+ {
+  "id": 171,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL (ALKE CO BOLIVIA)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.13248056076146,
+   "lat": -17.754864545986955
+  }
+ },
+ {
+  "id": 172,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Parque Industrial  (EMPACAR)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.1322870948,
+   "lat": -17.754573407999995
+  }
+ },
+ {
+  "id": 173,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "MERCADO LAS AMERICAS (junto al modulo EL PARAISO)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.195927013951355,
+   "lat": -17.85729306173655
+  }
+ },
+ {
+  "id": 174,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "4I Anillo Ingreso a la Embotelladora Coca Cola PARQUE INDUSTRIAL",
+  "usoId": "1",
+  "position": {
+   "lng": -63.146990940100004,
+   "lat": -17.769270376399998
+  }
+ },
+ {
+  "id": 175,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "4I Anillo Ingreso a la Embotelladora Coca Cola PARQUE INDUSTRIAL",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1471570638,
+   "lat": -17.768618110699997
+  }
+ },
+ {
+  "id": 176,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av 2 De Agosto entre 5 y 6 Anillo Mercado LOS TUSEQUIS",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15385114071382,
+   "lat": -17.741474954434775
+  }
+ },
+ {
+  "id": 177,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PROLONGACION MUTUALISTA ENTRE 5l Y 6r ANILLO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14816422000263,
+   "lat": -17.747868574098234
+  }
+ },
+ {
+  "id": 178,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14550913346315,
+   "lat": -17.76828740914254
+  }
+ },
+ {
+  "id": 179,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/Diagonal 4",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1445510627,
+   "lat": -17.7531962608
+  }
+ },
+ {
+  "id": 180,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "4I Aillo 1 cuadra antes de llegar a la Av Mutualista entrand 20mt s/PI",
+  "usoId": "2",
+  "position": {
+   "lng": -63.1517200639,
+   "lat": -17.758997346399997
+  }
+ },
+ {
+  "id": 181,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "4I ANILLO y CANAL COTOCA (ALMACENES SAGUAPAC)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1468089188,
+   "lat": -17.774099140399997
+  }
+ },
+ {
+  "id": 182,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Parque Industrial  (EMPACAR)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.13211226676673,
+   "lat": -17.75432246362757
+  }
+ },
+ {
+  "id": 184,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Libertad casi 2BAnillo (Hotel Cortez)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18435554820792,
+   "lat": -17.7716900880943
+  }
+ },
+ {
+  "id": 185,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CARCEL DE PALMASOLA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18368364499673,
+   "lat": -17.8742073906507
+  }
+ },
+ {
+  "id": 186,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. Adolfo Roman hijo entre 3( y 4l Anillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15680454512118,
+   "lat": -17.803990648522934
+  }
+ },
+ {
+  "id": 187,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. Pirai casi 3  Anillo Interno (En la jardinera junto al canal)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20357334027887,
+   "lat": -17.794051877424838
+  }
+ },
+ {
+  "id": 188,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "OF. CENTRAL SAGUAPAC (INGRESO VEHICULAR)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.185450413736184,
+   "lat": -17.801807221332417
+  }
+ },
+ {
+  "id": 189,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "1º ANILLO y C/ LA RIVA (EX TERMINAL)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18670492095426,
+   "lat": -17.79250759226145
+  }
+ },
+ {
+  "id": 191,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Abuna # 92 (Entre C/Moxos y Av. Trinidad)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17491321272312,
+   "lat": -17.77254506325531
+  }
+ },
+ {
+  "id": 192,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Tercer Anillo Interno - Av. Beni",
+  "usoId": "1",
+  "position": {
+   "lng": -63.174090621146725,
+   "lat": -17.75972298375386
+  }
+ },
+ {
+  "id": 193,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Radial 3 - Cuarto Anillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1634362494,
+   "lat": -17.7507980799
+  }
+ },
+ {
+  "id": 194,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/DIAGONAL 3 PARQUE IDUSTRILA",
+  "usoId": "2",
+  "position": {
+   "lng": -63.14438770942175,
+   "lat": -17.77351079681481
+  }
+ },
+ {
+  "id": 195,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Parque Industrial (Entrada Principal CIMAL)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.141036210651166,
+   "lat": -17.770382500225406
+  }
+ },
+ {
+  "id": 196,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/TRANSVERSAL 6 (lado PAPER KING)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14135005249986,
+   "lat": -17.767392216538894
+  }
+ },
+ {
+  "id": 197,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. ROQUE y CORONADO (Interior FEXPO C/SOTO Esq. Av Almendrillo )",
+  "usoId": "2",
+  "position": {
+   "lng": -63.210157407179565,
+   "lat": -17.784665907598203
+  }
+ },
+ {
+  "id": 198,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Santos Dumont C\\ Selva",
+  "usoId": "1",
+  "position": {
+   "lng": -63.180389243865974,
+   "lat": -17.808598178304518
+  }
+ },
+ {
+  "id": 199,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Radial 174  pasando el 5vAnillo Frente a la Calle 1",
+  "usoId": "1",
+  "position": {
+   "lng": -63.220355165808236,
+   "lat": -17.81280480744424
+  }
+ },
+ {
+  "id": 200,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Honduras (CRE)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.189129364444014,
+   "lat": -17.77320843292865
+  }
+ },
+ {
+  "id": 201,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Don Bosco Av. Irala",
+  "usoId": "1",
+  "position": {
+   "lng": -63.176563093332355,
+   "lat": -17.791821933015193
+  }
+ },
+ {
+  "id": 202,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. ANA BARBA y AV. OMAR CHAVEZ",
+  "usoId": "1",
+  "position": {
+   "lng": -63.186492840731994,
+   "lat": -17.798053232432576
+  }
+ },
+ {
+  "id": 203,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Cañoto  Calle Mario Flores",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18837738168643,
+   "lat": -17.787840922501033
+  }
+ },
+ {
+  "id": 204,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Centenario  frente al ingreso a la U.A.G.",
+  "usoId": "1",
+  "position": {
+   "lng": -63.191472892062784,
+   "lat": -17.77979345719522
+  }
+ },
+ {
+  "id": 205,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Uruguay y Av. Mons. Rivero Diagonal Palacio de justicia",
+  "usoId": "1",
+  "position": {
+   "lng": -63.182106060657105,
+   "lat": -17.774556159136676
+  }
+ },
+ {
+  "id": 207,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Grigota Esq. Av. Las Palmas",
+  "usoId": "1",
+  "position": {
+   "lng": -63.2029444339122,
+   "lat": -17.806856167663835
+  }
+ },
+ {
+  "id": 208,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. San Martin y entrada a la Normal Enrique F",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19633259771018,
+   "lat": -17.7637914655389
+  }
+ },
+ {
+  "id": 209,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. PERIMETRAL EXTERNA PARQUE INDUSTRIAL",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13528308241035,
+   "lat": -17.75510278561234
+  }
+ },
+ {
+  "id": 210,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/DIAGONAL 3 Parque Industrial (Frente a PLASMAR)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1421433493929,
+   "lat": -17.758861985761143
+  }
+ },
+ {
+  "id": 211,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/DIAGONAL 3 Parque Industrial (lado MADEPA)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.144790632254335,
+   "lat": -17.762793073552736
+  }
+ },
+ {
+  "id": 212,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Cuarto Anillo - Radial 23",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20563058549658,
+   "lat": -17.766082082394533
+  }
+ },
+ {
+  "id": 213,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "36 Anillo int Frente al Zoo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1852473089054,
+   "lat": -17.760496497020696
+  }
+ },
+ {
+  "id": 214,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Mutualista y 3er. Anillo Int. (Mercado Mutualista)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.160734593200004,
+   "lat": -17.7643288106
+  }
+ },
+ {
+  "id": 215,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Av. La Salle Radial 25 a 1 Cuadra 4°Anillo Int. (Brigada Norte)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19145114869481,
+   "lat": -17.753056052321185
+  }
+ },
+ {
+  "id": 216,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Ricardo Jaime Freire Av. San Martin",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1907068382586,
+   "lat": -17.77207354547253
+  }
+ },
+ {
+  "id": 217,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Sexto Anillo\\Carretera al Norte (Reubicado por la Construcion del paso de nivel)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1683645155917,
+   "lat": -17.731806050510794
+  }
+ },
+ {
+  "id": 218,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Canal Isuto Tercer Anillo Av. La Salle",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19143907987196,
+   "lat": -17.76331471513835
+  }
+ },
+ {
+  "id": 219,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Cuarto Anillo - Radial 27",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18115831027115,
+   "lat": -17.7501302650309
+  }
+ },
+ {
+  "id": 220,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Beni Esq. Segundo Anillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17860654596601,
+   "lat": -17.77004334365532
+  }
+ },
+ {
+  "id": 221,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av.EL CRISTO - entre C/ Placido Mendez y Cap. M. Rodriguez",
+  "usoId": "1",
+  "position": {
+   "lng": -63.181232585916085,
+   "lat": -17.764496774261897
+  }
+ },
+ {
+  "id": 222,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/TRANSVERSAL 7 l (FAMOSA)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.140909001400004,
+   "lat": -17.765330240600004
+  }
+ },
+ {
+  "id": 223,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. DIAGONAL 2 (Lado Bco. MERCANTIL)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.143523644756236,
+   "lat": -17.767683152002608
+  }
+ },
+ {
+  "id": 224,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Cuarto Anillo y Av. Hernando Sanabria Radial 21  Surtidor VANGAS",
+  "usoId": "1",
+  "position": {
+   "lng": -63.21596817817088,
+   "lat": -17.7775664650495
+  }
+ },
+ {
+  "id": 225,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. ROQUE y CORONADO  Interior FEXPO Av. GUAYACAN Esq. C/YESQUERO",
+  "usoId": "2",
+  "position": {
+   "lng": -63.20779209818756,
+   "lat": -17.78420869190897
+  }
+ },
+ {
+  "id": 226,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Cuarto Anillo - Radial 22",
+  "usoId": "1",
+  "position": {
+   "lng": -63.21019299228939,
+   "lat": -17.77091621131924
+  }
+ },
+ {
+  "id": 227,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Rio Grande y Av. Santos Dumont (Pasando el Surtidor)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.180371757160245,
+   "lat": -17.800239984431485
+  }
+ },
+ {
+  "id": 228,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Cañoto Esq. Ingavi",
+  "usoId": "1",
+  "position": {
+   "lng": -63.189087884677825,
+   "lat": -17.785446808330946
+  }
+ },
+ {
+  "id": 229,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Nueva Feria paralela a la via Ferrea",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15442228504894,
+   "lat": -17.79132565210094
+  }
+ },
+ {
+  "id": 230,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Virgen de Cotoca y Segundo Anillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16430478421658,
+   "lat": -17.78202251059723
+  }
+ },
+ {
+  "id": 231,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle La Guardia La Ramada 2do. Anillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19249735882389,
+   "lat": -17.796614046842258
+  }
+ },
+ {
+  "id": 232,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Japon 3er. Anillo Calle Diego Guerra",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15380236723675,
+   "lat": -17.77422222181611
+  }
+ },
+ {
+  "id": 233,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Rio Grande (Oficina Central Saguapac)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18638094847212,
+   "lat": -17.801885379554236
+  }
+ },
+ {
+  "id": 234,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Equipamiento Distrital (Industrias Eduardo)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15625290203483,
+   "lat": -17.78812799362978
+  }
+ },
+ {
+  "id": 235,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "4º ANILLO BG BOLIVIA (E/ AV. ROCA y CORONADO y AV. EL PALMAR)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.21696237697762,
+   "lat": -17.78903030584924
+  }
+ },
+ {
+  "id": 236,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Los Toborochi (detras de Bingo Bahiti)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.169762148087976,
+   "lat": -17.76994376154345
+  }
+ },
+ {
+  "id": 237,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "5T Anillo esq. Beni acera EB Norte Saguapac",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16572976453168,
+   "lat": -17.741875150040624
+  }
+ },
+ {
+  "id": 238,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Centenario - Segundo Anillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.194030549334315,
+   "lat": -17.779403925603326
+  }
+ },
+ {
+  "id": 239,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Pirai y Segundo Anillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19496516657308,
+   "lat": -17.790132742037986
+  }
+ },
+ {
+  "id": 240,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Av. Doble Via a la Guardia Cuarto Anillo (PARQUEO DEL HIPERMAXI)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20795520880133,
+   "lat": -17.81136667226311
+  }
+ },
+ {
+  "id": 241,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Cuellar y Cañoto 1°Anillo (Plaza 6 de agosto)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18854735127615,
+   "lat": -17.779832263355154
+  }
+ },
+ {
+  "id": 242,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle 21 de Mayo y Corte Electoral",
+  "usoId": "1",
+  "position": {
+   "lng": -63.184439042025836,
+   "lat": -17.776320379099538
+  }
+ },
+ {
+  "id": 243,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Landivar Esq. Cecilio Jordan (Sub Estacion CRE)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19196420978345,
+   "lat": -17.78484524776789
+  }
+ },
+ {
+  "id": 244,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Segundo Anillo Parque Urbano  C\\ Cap. Arrien",
+  "usoId": "1",
+  "position": {
+   "lng": -63.166325247069025,
+   "lat": -17.79377798553645
+  }
+ },
+ {
+  "id": 245,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "B/Est. Argentina C/Gral. Fermin Rivero Esq. J",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15293245585147,
+   "lat": -17.799989526951396
+  }
+ },
+ {
+  "id": 246,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Perimetral Esq. Calle Carlos M. Barbery",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16974694484555,
+   "lat": -17.799472059592276
+  }
+ },
+ {
+  "id": 247,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Carretera a Cotoca y Guaracachi",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14264921921873,
+   "lat": -17.77819567922453
+  }
+ },
+ {
+  "id": 249,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Cuarto Anillo Esq. Modesto Saavedra",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14867911354926,
+   "lat": -17.791143815832594
+  }
+ },
+ {
+  "id": 250,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Uruguay (Esta en la Jardinera del camellon)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1789902704,
+   "lat": -17.774525778900003
+  }
+ },
+ {
+  "id": 251,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL Mz 40A (Almacenes de Cre)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.1395039553,
+   "lat": -17.774241850599996
+  }
+ },
+ {
+  "id": 252,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. San Martin y Calle Domingo Fautino Sarmiento",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19298737577978,
+   "lat": -17.768869990320145
+  }
+ },
+ {
+  "id": 253,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Grigorta Tercer Anillo Interno",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1998718600435,
+   "lat": -17.80415455899998
+  }
+ },
+ {
+  "id": 255,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Tercer Anillo Externo y Pasaje Hnas Chalot",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19799863631252,
+   "lat": -17.76410427325611
+  }
+ },
+ {
+  "id": 256,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Riveralta y Yacuma # 200",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17612881849788,
+   "lat": -17.773753806026857
+  }
+ },
+ {
+  "id": 257,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Charcas Av. Santa Cruz 2do. Anillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16534830389414,
+   "lat": -17.777947721784944
+  }
+ },
+ {
+  "id": 258,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/Bs. As.  Comercial Cañoto casi 1° Anillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.189149245328885,
+   "lat": -17.781194116646272
+  }
+ },
+ {
+  "id": 259,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. 26 de Febrero esq. Campus Univ. U.A.G.R.M.",
+  "usoId": "1",
+  "position": {
+   "lng": -63.192276409489246,
+   "lat": -17.77522214437574
+  }
+ },
+ {
+  "id": 260,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Tercer Anillo Frente al Club Polanco",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16334247553777,
+   "lat": -17.802801216784747
+  }
+ },
+ {
+  "id": 261,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Virgen de Cotoca y Tercer Anillo Interno",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1548566300747,
+   "lat": -17.781022336847514
+  }
+ },
+ {
+  "id": 262,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Tercer Anillo y Av. Ovidio Barbery",
+  "usoId": "1",
+  "position": {
+   "lng": -63.188086325512906,
+   "lat": -17.759450840101366
+  }
+ },
+ {
+  "id": 263,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Cuarto Anillo Av. 2 de Agosto",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15689384224506,
+   "lat": -17.75482952005792
+  }
+ },
+ {
+  "id": 264,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Parque Industrial (Deposito de Cotas)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.13612779000589,
+   "lat": -17.77343110740022
+  }
+ },
+ {
+  "id": 266,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Radial 26 Calle Dr. Ismael Suarez",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19121401437731,
+   "lat": -17.756935445680508
+  }
+ },
+ {
+  "id": 267,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Alemana - Tercer Anillo Interno",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16719927412452,
+   "lat": -17.7605462703558
+  }
+ },
+ {
+  "id": 268,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL MZ-4 ( kimberly)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.145043379343605,
+   "lat": -17.773607531368423
+  }
+ },
+ {
+  "id": 269,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL MZ-4 kimberly",
+  "usoId": "2",
+  "position": {
+   "lng": -63.145521198997756,
+   "lat": -17.773695305573035
+  }
+ },
+ {
+  "id": 270,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Parque Industrial (frente a MADEPA)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.143399649296086,
+   "lat": -17.77083024342967
+  }
+ },
+ {
+  "id": 271,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Hernando Sanabria Plazuela 3 de Mayo (frente Taller Daytona)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19777995543145,
+   "lat": -17.778762119585306
+  }
+ },
+ {
+  "id": 272,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Doble Via la Gardia y 6l Anillo (fabrica caramelos WATH)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.21955405989087,
+   "lat": -17.822037106182822
+  }
+ },
+ {
+  "id": 273,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "2º ANILLO, C/ TRISTAN ROCA y C/ ANGEL SANDOVAL, FRENTE IGLESIA FATIMA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.191797558552544,
+   "lat": -17.799374020693357
+  }
+ },
+ {
+  "id": 274,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Rafael Peña Primer Anillo (Caja Nal. Seguro)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18796438805209,
+   "lat": -17.778235534104464
+  }
+ },
+ {
+  "id": 275,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Ballivian y Fray del Pilar",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1708079418412,
+   "lat": -17.78389866332882
+  }
+ },
+ {
+  "id": 276,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Tte. Walter Vega y Av. Viedma",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17201190250419,
+   "lat": -17.790844499338363
+  }
+ },
+ {
+  "id": 277,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Virgen de Cotoca y Calle Angel Chavez Ruiz",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1537562628692,
+   "lat": -17.78134182212696
+  }
+ },
+ {
+  "id": 278,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Parque Industrial (Plasticos El Carmen)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.138090266854434,
+   "lat": -17.753694660067953
+  }
+ },
+ {
+  "id": 279,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/CAÑADA LARGA  (BARRIO LAZARETO MERCADO SAN JOSE OBRERO)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16037187584776,
+   "lat": -17.783523908809734
+  }
+ },
+ {
+  "id": 280,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "3°Anillo Int. Entrada Principal Diablo Rojos",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17646652482518,
+   "lat": -17.810093055637264
+  }
+ },
+ {
+  "id": 281,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL Mz 40A (Almacenes de CRE)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.13857140980001,
+   "lat": -17.774008835299995
+  }
+ },
+ {
+  "id": 282,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Roque Coronado pasando 25mt el 4danillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.217016531119405,
+   "lat": -17.785811191470337
+  }
+ },
+ {
+  "id": 283,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL Mz 40A (Almacenes de CRE)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.13736381449373,
+   "lat": -17.773269503198165
+  }
+ },
+ {
+  "id": 284,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av.Banzer Tercer Anillo Interno (SHOPPING FIDALGA)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.178527808407985,
+   "lat": -17.758836442447826
+  }
+ },
+ {
+  "id": 285,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Enrique Finot  (Hotel Yotau)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.192183053319155,
+   "lat": -17.771925665236456
+  }
+ },
+ {
+  "id": 286,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Carretera al Norte Quinto Anillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1711440613215,
+   "lat": -17.739892685589133
+  }
+ },
+ {
+  "id": 287,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Segundo Anillo - Av. Roca y Coronado (Mercado San Luis)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19524750463804,
+   "lat": -17.784504993764394
+  }
+ },
+ {
+  "id": 288,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Roca y Coronado 3RAnillo interno (Junto al Surtidor)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20416343318155,
+   "lat": -17.78516618528613
+  }
+ },
+ {
+  "id": 289,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. German Busch - 33Anillo Int. Diagonal del Super",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20224549575521,
+   "lat": -17.772234078749374
+  }
+ },
+ {
+  "id": 290,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Tercer Anillo Externo casi Tomas de Lezo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18708477871281,
+   "lat": -17.81376206754224
+  }
+ },
+ {
+  "id": 291,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Warnes y Av Argomosa",
+  "usoId": "1",
+  "position": {
+   "lng": -63.171507279439126,
+   "lat": -17.785321781542667
+  }
+ },
+ {
+  "id": 293,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "2º ANILLO C/ ISABEL LA CATOLICA,  SURTIDOR LA RAMADA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19361200643265,
+   "lat": -17.796322612338123
+  }
+ },
+ {
+  "id": 294,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "SubEstacion CRE y Escuela Militar de ingenieria EMI",
+  "usoId": "1",
+  "position": {
+   "lng": -63.179336112318666,
+   "lat": -17.812305046355956
+  }
+ },
+ {
+  "id": 295,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "3T Anillo Int (Sub Estacion CRE) Casi Av Banzer (lado Surt. GASCO)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18013905745052,
+   "lat": -17.759539675369652
+  }
+ },
+ {
+  "id": 296,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Parque Industrial (Frente Aceite RICO)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13701460107545,
+   "lat": -17.756045856119773
+  }
+ },
+ {
+  "id": 297,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. ARGENTINA ESQ. 2 DO. ANILLO FRENTE MADRE INDIA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17538482134951,
+   "lat": -17.797774033637918
+  }
+ },
+ {
+  "id": 298,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Roque Coronado Pasando 3r Anillo Int",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20504532044205,
+   "lat": -17.78512518810412
+  }
+ },
+ {
+  "id": 299,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. LEONARDO DAVINCI y C/5 Este (frente al equipamiento)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.152234307965024,
+   "lat": -17.81121625344532
+  }
+ },
+ {
+  "id": 300,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. La Salle Canal Izuto",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18994547056254,
+   "lat": -17.768981486046815
+  }
+ },
+ {
+  "id": 301,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Parque Industrial (diagonal DURALIT)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14030935417327,
+   "lat": -17.76130144437379
+  }
+ },
+ {
+  "id": 302,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Parque Industrial (DISMAC)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1417369141,
+   "lat": -17.7648374984
+  }
+ },
+ {
+  "id": 303,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. ROQUE y CORONADO  Interior FEXPO Av. BIBOSI Esq. Av. PICANA",
+  "usoId": "2",
+  "position": {
+   "lng": -63.20733661298381,
+   "lat": -17.78358829113911
+  }
+ },
+ {
+  "id": 304,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. ROQUE y CORONADO  (Interior FEXPO  Stand de Saguapac)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.208546641709326,
+   "lat": -17.783070177108108
+  }
+ },
+ {
+  "id": 305,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "38Anillo Int. Cnel. Suarez (Colg. Tereza Añez de Alba o Antofagasta)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19455312186849,
+   "lat": -17.808621305388332
+  }
+ },
+ {
+  "id": 306,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. El Palmar (LOS LOTES ) Frente Agencia EL PALMAR",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17278731092566,
+   "lat": -17.861174466690386
+  }
+ },
+ {
+  "id": 307,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Yacuma y Av. Trinidad Casi Av Uruguay 1PAnillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17611907104196,
+   "lat": -17.774532538120923
+  }
+ },
+ {
+  "id": 308,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Mamore Esq. Acre",
+  "usoId": "1",
+  "position": {
+   "lng": -63.175800500949585,
+   "lat": -17.771971500320753
+  }
+ },
+ {
+  "id": 309,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Moxos # 178",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17673054412624,
+   "lat": -17.7733145110327
+  }
+ },
+ {
+  "id": 310,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Entrada a la Bimodal (ingresan por la Av. Brazil)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.161924541406655,
+   "lat": -17.788114335149
+  }
+ },
+ {
+  "id": 311,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Canal Cotoca Tercer Anillo Interno",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1555354802215,
+   "lat": -17.776395977000508
+  }
+ },
+ {
+  "id": 312,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Est. Ferroviaria Guaracachi Entrada Principal",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13700192297676,
+   "lat": -17.78336991683805
+  }
+ },
+ {
+  "id": 313,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Parque Industrial (Entrada Principal Galletas)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.140234178105885,
+   "lat": -17.759162444597077
+  }
+ },
+ {
+  "id": 314,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/PERIMETRAL INTERNA  (Fideos LAZZARONI)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.137485766366005,
+   "lat": -17.76066098522328
+  }
+ },
+ {
+  "id": 315,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Paragua - 3er. Anillo Interno (Tecnologico Santa Cruz)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15620611896511,
+   "lat": -17.7702518403717
+  }
+ },
+ {
+  "id": 316,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Segundo Anillo (Bingo Bihiti)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.170093443556404,
+   "lat": -17.770321407651533
+  }
+ },
+ {
+  "id": 317,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Carretera al Norte Cuarto Anillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17480441041949,
+   "lat": -17.749222063197543
+  }
+ },
+ {
+  "id": 318,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Dentro de la Urb. La Hacienda",
+  "usoId": "2",
+  "position": {
+   "lng": -63.167584718832266,
+   "lat": -17.739981536304306
+  }
+ },
+ {
+  "id": 319,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Alemana - Calle Los Toborochis",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17076263370276,
+   "lat": -17.76957960660107
+  }
+ },
+ {
+  "id": 320,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Parque Industrial (Agroquimica Boliviana) LA CALERA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13922562928983,
+   "lat": -17.762779265400596
+  }
+ },
+ {
+  "id": 321,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/TRANSVERSAL 7 l (FAMOSA)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1400584415,
+   "lat": -17.765819900499988
+  }
+ },
+ {
+  "id": 322,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. ROQUE y CORONADO  (Interior FEXPO Av. BIBOSI Esq. C/Pino \"Estand CRE\")",
+  "usoId": "2",
+  "position": {
+   "lng": -63.20922908466407,
+   "lat": -17.78377749803428
+  }
+ },
+ {
+  "id": 323,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. German Busch entrada al Campus Universitario",
+  "usoId": "1",
+  "position": {
+   "lng": -63.195987219936015,
+   "lat": -17.773178164408908
+  }
+ },
+ {
+  "id": 324,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Guacaya Entre Caripui y Chituri",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19751544010347,
+   "lat": -17.795459493558422
+  }
+ },
+ {
+  "id": 325,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Callel Espaya y Caeoto 1pAnillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.185844781623366,
+   "lat": -17.77616461944511
+  }
+ },
+ {
+  "id": 326,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Omar Chavez Esq. Av. Grigota",
+  "usoId": "1",
+  "position": {
+   "lng": -63.187101588629,
+   "lat": -17.79367787715473
+  }
+ },
+ {
+  "id": 327,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Esq. Av. Irala y Calle Mons. Satiesteban LAIN",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17931718915429,
+   "lat": -17.792198590513422
+  }
+ },
+ {
+  "id": 328,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "4º ANILLO y C/ P. BALTAZAR ESPINOZA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15064873178657,
+   "lat": -17.799620707886465
+  }
+ },
+ {
+  "id": 329,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "3° Anillo Interno frente Surt. Juan Pablo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17080994991277,
+   "lat": -17.806799022236895
+  }
+ },
+ {
+  "id": 330,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. La Barranca Calle Felipe Leonor Rivera (a i Cuadra de los Bomberos)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.174964855783415,
+   "lat": -17.800287422657505
+  }
+ },
+ {
+  "id": 332,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Cuarto Anillo y Radial 8 Av. Brazil",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14835340085728,
+   "lat": -17.785187486316534
+  }
+ },
+ {
+  "id": 333,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Mons. Rivero Segundo Anillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.182339800429496,
+   "lat": -17.770910641266273
+  }
+ },
+ {
+  "id": 334,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/PEATONAL Parque Industrial (Subestacion CRE)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.139370997030966,
+   "lat": -17.752943798871904
+  }
+ },
+ {
+  "id": 335,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Calle Ballivian y Cobija",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17453330134719,
+   "lat": -17.78424259931913
+  }
+ },
+ {
+  "id": 336,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Calle Pari Esq. Independencia",
+  "usoId": "1",
+  "position": {
+   "lng": -63.182288852177024,
+   "lat": -17.786975715841695
+  }
+ },
+ {
+  "id": 338,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Calle Sucre y Cobija",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17499544361772,
+   "lat": -17.783258299366636
+  }
+ },
+ {
+  "id": 343,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Calle Charcas Esq. Avaroa",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17519723851946,
+   "lat": -17.77984690908856
+  }
+ },
+ {
+  "id": 344,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Calle Las Dalias  B\\ Guapay",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20064124965716,
+   "lat": -17.762802873690624
+  }
+ },
+ {
+  "id": 345,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Perimetral Entrada angar de Trompillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17694524409543,
+   "lat": -17.7991829092459
+  }
+ },
+ {
+  "id": 346,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Calle Republiquetas Esq. Rene Moreno",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18100050103199,
+   "lat": -17.787808215931943
+  }
+ },
+ {
+  "id": 348,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Calle Tarija Casi Av. Irala",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17439929013165,
+   "lat": -17.791158744795073
+  }
+ },
+ {
+  "id": 349,
+  "uso": "Privado",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Radial 18 Cond Monti Bello",
+  "usoId": "2",
+  "position": {
+   "lng": -63.22059127516034,
+   "lat": -17.798761609458598
+  }
+ },
+ {
+  "id": 351,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Urb. Cañoto Calle Bohemios",
+  "usoId": "1",
+  "position": {
+   "lng": -63.21573271657936,
+   "lat": -17.805256889988247
+  }
+ },
+ {
+  "id": 352,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Calle Cobija entre C/ Modes y Aguatin Saavedr",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17409518534302,
+   "lat": -17.788908354253365
+  }
+ },
+ {
+  "id": 354,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Viedma y esq.Moldes",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17143304074082,
+   "lat": -17.787365068351885
+  }
+ },
+ {
+  "id": 355,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Calle Diego de Mendoza entre Ejercito Nal y Velarde",
+  "usoId": "1",
+  "position": {
+   "lng": -63.181673291573965,
+   "lat": -17.793819928992324
+  }
+ },
+ {
+  "id": 356,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Calle Gualberto Villarroel y Andres Manzo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17623242515444,
+   "lat": -17.79393201362951
+  }
+ },
+ {
+  "id": 357,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Entre C\\ Nicomedez y Severo Vaquez Machicado",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17436370781652,
+   "lat": -17.803099022813647
+  }
+ },
+ {
+  "id": 358,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Barrio Jardin Botanico (detras de la Escuela)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.22579984832265,
+   "lat": -17.811026646935172
+  }
+ },
+ {
+  "id": 362,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "JUNTO AL POZO BCT-1 (BALCON 3)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.29157936537659,
+   "lat": -17.904716886754915
+  }
+ },
+ {
+  "id": 363,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "ENTRADA PARQUE EMPRESARIAL II",
+  "usoId": "2",
+  "position": {
+   "lng": -63.14853878866643,
+   "lat": -17.67524884749707
+  }
+ },
+ {
+  "id": 364,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL IND. SAN JORGE PASANDO EL TRILLO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1390084761651,
+   "lat": -17.766972406187804
+  }
+ },
+ {
+  "id": 365,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "2° ANILLO ESQ. ORTON (OFICINAS S.E.R.)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.172983039164386,
+   "lat": -17.770458197034902
+  }
+ },
+ {
+  "id": 366,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UNA CUADRA ANTES DE LA AV. 3 PASOS AL FRENTE (DISTRITO REDES DE GAS YPFB)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.160288624847915,
+   "lat": -17.79596137361376
+  }
+ },
+ {
+  "id": 367,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. SANTOS DUMONTS 1 CUADRA ANTES DEL 4T ANILLO Y ENTRANDO 1",
+  "usoId": "1",
+  "position": {
+   "lng": -63.183528269210704,
+   "lat": -17.823793918206274
+  }
+ },
+ {
+  "id": 368,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "SAGUAPAC OFICINA CENTRAL (CANCHA POLIFUNCIONAL)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18618707012219,
+   "lat": -17.803056510827197
+  }
+ },
+ {
+  "id": 370,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV MOSCU ESQ. CALLE SAN ANTONIO (LA CUCHILLA)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20067923058131,
+   "lat": -17.824095995666728
+  }
+ },
+ {
+  "id": 371,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Av. Ejercito Nal. Esq. Andres Manso",
+  "usoId": "1",
+  "position": {
+   "lng": -63.182304055769734,
+   "lat": -17.79489805148946
+  }
+ },
+ {
+  "id": 374,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Av C.Cotoca 3 Cuadras antes 3o entrando l Cod Usu 015522300",
+  "usoId": "1",
+  "position": {
+   "lng": -63.157469756475585,
+   "lat": -17.777972627232504
+  }
+ },
+ {
+  "id": 376,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Calle Jose M. Bazan y Cnel. Hermogenes Ibañes",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16117790023654,
+   "lat": -17.760276572363708
+  }
+ },
+ {
+  "id": 377,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Calle Padre V. Rivero Av. Cristo Redentor (Universidad NUR)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18273348344984,
+   "lat": -17.769134815453874
+  }
+ },
+ {
+  "id": 378,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "Calle Victorino Rivero detras de Univ. NUR",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18373113735025,
+   "lat": -17.769172569414923
+  }
+ },
+ {
+  "id": 380,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle Moldes y Av VIEDMA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17167859188699,
+   "lat": -17.787627008954377
+  }
+ },
+ {
+  "id": 381,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. PRINCIPAL RADIAL 2  (BIOFARMA)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.150437744132866,
+   "lat": -17.714679620493754
+  }
+ },
+ {
+  "id": 382,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV G77 a 1 Cuadra de la Carretera al Norte Ingreso a PARQUE EMPRESARIAL I",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15667453766274,
+   "lat": -17.676217531659304
+  }
+ },
+ {
+  "id": 384,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CALLE INTERNA (PARQUE EMPRESARIAL II)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.14387409892342,
+   "lat": -17.672107308021886
+  }
+ },
+ {
+  "id": 385,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CALLE INTERNA (PARQUE EMPRESARIAL II)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.1495146311,
+   "lat": -17.6733292271
+  }
+ },
+ {
+  "id": 386,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "PARTE TRASERA COLEGIO SAINT GEORGE",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1658563977,
+   "lat": -17.7522650655
+  }
+ },
+ {
+  "id": 387,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CALLE DIAGONAL 2",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1415406052,
+   "lat": -17.7632183546
+  }
+ },
+ {
+  "id": 388,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "DIAGONAL 3  (FABRICA DE PLASTICOS)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.143994541800005,
+   "lat": -17.761803690599997
+  }
+ },
+ {
+  "id": 389,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "ISABEL LA CATOLICA ESQ. HUMBERTO BASQUEZ MACHICADO (MERCADO LA RAMADA)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18961483471537,
+   "lat": -17.79120816654483
+  }
+ },
+ {
+  "id": 390,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CALLE INTERNA (DE LA FERIA EXPOCRUZ)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.20775508677042,
+   "lat": -17.784830713094227
+  }
+ },
+ {
+  "id": 391,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "TALLERES DE ACTIVO FIJO GMSC",
+  "usoId": "1",
+  "position": {
+   "lng": -63.0924770218,
+   "lat": -17.733947847600003
+  }
+ },
+ {
+  "id": 392,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV CRISTO REDENTOR",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15926473185359,
+   "lat": -17.68412468049782
+  }
+ },
+ {
+  "id": 393,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "MERCADO EL CARMEN",
+  "usoId": "1",
+  "position": {
+   "lng": -63.06940740952763,
+   "lat": -17.717186968346148
+  }
+ },
+ {
+  "id": 394,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "NUEVA FERIA BARRIO LINDO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15419438667967,
+   "lat": -17.79049109938118
+  }
+ },
+ {
+  "id": 395,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "NUEVA FERIA BARRIO LINDO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15276599378397,
+   "lat": -17.79072813515984
+  }
+ },
+ {
+  "id": 396,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL (CENTRO COMERCIAL )",
+  "usoId": "2",
+  "position": {
+   "lng": -63.13324881055044,
+   "lat": -17.762756939973716
+  }
+ },
+ {
+  "id": 397,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CENTRO COMERCIAL",
+  "usoId": "2",
+  "position": {
+   "lng": -63.13202640648351,
+   "lat": -17.764618631523746
+  }
+ },
+ {
+  "id": 398,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "A 1 CUADRA DEL INGRESO A LA LAGUNA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13626183609999,
+   "lat": -17.739374263599995
+  }
+ },
+ {
+  "id": 399,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "INGRESO a URB. MOZART",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17434643253803,
+   "lat": -17.709361278522167
+  }
+ },
+ {
+  "id": 400,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. OLIMPICA y 7° ANILLO (SURTIDOR NUEVO)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20953418532162,
+   "lat": -17.84692770220786
+  }
+ },
+ {
+  "id": 403,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. BENI SUPER FIDALGA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.171858711531236,
+   "lat": -17.755125663165845
+  }
+ },
+ {
+  "id": 404,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL (DEPOSITOS DE DISMAC)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13742017012491,
+   "lat": -17.750407231248715
+  }
+ },
+ {
+  "id": 405,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "FERIA FEXPOCRUZ (ASOC. GANADEROS)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.21046377168835,
+   "lat": -17.783901209448636
+  }
+ },
+ {
+  "id": 406,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "FERIA EXPOCRUZ (PATIO DE COMIDAS)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.207934435611186,
+   "lat": -17.78320795324872
+  }
+ },
+ {
+  "id": 407,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "INGRESO AL COND. LA FONTANA FAMILY CLUB",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13981739001784,
+   "lat": -17.687890429017685
+  }
+ },
+ {
+  "id": 408,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "DEPOSITOS GM S.C. ACTIVO FIJO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.0913826607,
+   "lat": -17.7341143319
+  }
+ },
+ {
+  "id": 409,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. G77  casi AV. PLAY LAND (POZO 57)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.12998286976291,
+   "lat": -17.70205204600169
+  }
+ },
+ {
+  "id": 410,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "COND. LA HACIENDA DEL URUBO",
+  "usoId": "2",
+  "position": {
+   "lng": -63.22634977927623,
+   "lat": -17.749538596461246
+  }
+ },
+ {
+  "id": 411,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CANAL ISUTO 8° ANILLO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17814512330877,
+   "lat": -17.71783205544349
+  }
+ },
+ {
+  "id": 412,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. EL PALMAR (SURTIDOR EL PALMAR)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.166629851073566,
+   "lat": -17.867705789718915
+  }
+ },
+ {
+  "id": 438,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "8 ANILLO, B/ EL REMANSO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1796271116427,
+   "lat": -17.71300385168306
+  }
+ },
+ {
+  "id": 439,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV ALEMANA (NUEVO MERCADO LOS POZOS)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14714443290893,
+   "lat": -17.7258777538488
+  }
+ },
+ {
+  "id": 440,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "3º ANILLO INTERNO (SINERGY)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16622902652841,
+   "lat": -17.761230654672303
+  }
+ },
+ {
+  "id": 441,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "3º ANILLO EXTERNO (HIPERMAXI)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.158329857966216,
+   "lat": -17.765267153106375
+  }
+ },
+ {
+  "id": 442,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "INGERSO PRINCIPAL URB. RIO SIERRA II",
+  "usoId": "2",
+  "position": {
+   "lng": -63.22604364687065,
+   "lat": -17.771352692953
+  }
+ },
+ {
+  "id": 443,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.125498857407976,
+   "lat": -17.549133748597125
+  }
+ },
+ {
+  "id": 444,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.12045621620295,
+   "lat": -17.54673249465699
+  }
+ },
+ {
+  "id": 445,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.11625086696949,
+   "lat": -17.542097977345463
+  }
+ },
+ {
+  "id": 446,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.112140061599995,
+   "lat": -17.53772925099999
+  }
+ },
+ {
+  "id": 447,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1066569995,
+   "lat": -17.532764582400002
+  }
+ },
+ {
+  "id": 448,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1026812007,
+   "lat": -17.529159987799996
+  }
+ },
+ {
+  "id": 449,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.11100749840098,
+   "lat": -17.518979073204104
+  }
+ },
+ {
+  "id": 450,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.11604518096959,
+   "lat": -17.51498092168145
+  }
+ },
+ {
+  "id": 451,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.120410350736634,
+   "lat": -17.520067315753767
+  }
+ },
+ {
+  "id": 452,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.126113693103704,
+   "lat": -17.525306427375572
+  }
+ },
+ {
+  "id": 453,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.129574266592286,
+   "lat": -17.529471201361176
+  }
+ },
+ {
+  "id": 454,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13460871946553,
+   "lat": -17.534032567930577
+  }
+ },
+ {
+  "id": 455,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14159112109557,
+   "lat": -17.53517566237026
+  }
+ },
+ {
+  "id": 456,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13710305743148,
+   "lat": -17.543341073221544
+  }
+ },
+ {
+  "id": 457,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13456199887224,
+   "lat": -17.54732903106063
+  }
+ },
+ {
+  "id": 458,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.132096918186946,
+   "lat": -17.552293120296213
+  }
+ },
+ {
+  "id": 459,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13794155652242,
+   "lat": -17.555687810784992
+  }
+ },
+ {
+  "id": 460,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14273759,
+   "lat": -17.558549429799996
+  }
+ },
+ {
+  "id": 461,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14185104617815,
+   "lat": -17.566504757588913
+  }
+ },
+ {
+  "id": 462,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.142247705375894,
+   "lat": -17.56762531087163
+  }
+ },
+ {
+  "id": 463,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14451290645847,
+   "lat": -17.572728416205972
+  }
+ },
+ {
+  "id": 464,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.139252712499065,
+   "lat": -17.569814882689194
+  }
+ },
+ {
+  "id": 465,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13303807644872,
+   "lat": -17.57223442802685
+  }
+ },
+ {
+  "id": 466,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13452912171375,
+   "lat": -17.566609299259703
+  }
+ },
+ {
+  "id": 467,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.12743707782461,
+   "lat": -17.559522297890673
+  }
+ },
+ {
+  "id": 468,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.12742960563241,
+   "lat": -17.55278551519185
+  }
+ },
+ {
+  "id": 469,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.12758855801759,
+   "lat": -17.546131452933064
+  }
+ },
+ {
+  "id": 470,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.12768069295649,
+   "lat": -17.543148510088027
+  }
+ },
+ {
+  "id": 471,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.131920873272215,
+   "lat": -17.5433988255242
+  }
+ },
+ {
+  "id": 472,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.130127218701105,
+   "lat": -17.53859124049416
+  }
+ },
+ {
+  "id": 473,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.12472177664164,
+   "lat": -17.542653247315577
+  }
+ },
+ {
+  "id": 474,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1236066151,
+   "lat": -17.5364485543
+  }
+ },
+ {
+  "id": 475,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.125358314,
+   "lat": -17.532046402699997
+  }
+ },
+ {
+  "id": 476,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1196782696,
+   "lat": -17.537142334900008
+  }
+ },
+ {
+  "id": 477,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.11569978868807,
+   "lat": -17.53485802100398
+  }
+ },
+ {
+  "id": 478,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.12019713800737,
+   "lat": -17.530819262838577
+  }
+ },
+ {
+  "id": 479,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.12223459450238,
+   "lat": -17.529005831090164
+  }
+ },
+ {
+  "id": 480,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.12000445297365,
+   "lat": -17.52419928828549
+  }
+ },
+ {
+  "id": 481,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.112785102900006,
+   "lat": -17.5304615134
+  }
+ },
+ {
+  "id": 482,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.11377273855117,
+   "lat": -17.526832453600697
+  }
+ },
+ {
+  "id": 483,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.10952390231447,
+   "lat": -17.527178330136564
+  }
+ },
+ {
+  "id": 484,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT",
+  "usoId": "1",
+  "position": {
+   "lng": -63.114551491449056,
+   "lat": -17.521697817475797
+  }
+ },
+ {
+  "id": 485,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "6° ANILLO PARQUE INDUSTRIAL Mz-51",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13177310867774,
+   "lat": -17.75017666190465
+  }
+ },
+ {
+  "id": 486,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. EL PALMAR JUNTO AL MERCADO NUEVO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1602940828151,
+   "lat": -17.87590018973754
+  }
+ },
+ {
+  "id": 487,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. SANTOS DUMONT (EMP. PLACA CENTER)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19118144233702,
+   "lat": -17.86803577611582
+  }
+ },
+ {
+  "id": 488,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CALLE CHUBI EN LA ESQUINA CALLE GAVIOTA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19289951833799,
+   "lat": -17.7488001450835
+  }
+ },
+ {
+  "id": 489,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL (EMP. SYNERGY)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13496783219983,
+   "lat": -17.750725292099364
+  }
+ },
+ {
+  "id": 491,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "FERIA EXPOSICION (CERACA DEL ESCENARIO)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.20920307275491,
+   "lat": -17.78501108602233
+  }
+ },
+ {
+  "id": 492,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "COND. LOS PINTORES",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17310601380113,
+   "lat": -17.710325982328094
+  }
+ },
+ {
+  "id": 493,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "COND. LOS PINTORES",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17219623090548,
+   "lat": -17.710658273304162
+  }
+ },
+ {
+  "id": 494,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "COND. LOS PINTORES",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17349263446559,
+   "lat": -17.71115156843554
+  }
+ },
+ {
+  "id": 495,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "COND. LOS PINTORES",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17304661580548,
+   "lat": -17.711159852649537
+  }
+ },
+ {
+  "id": 496,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "COND. LOS PINTORES",
+  "usoId": "1",
+  "position": {
+   "lng": -63.172223456393176,
+   "lat": -17.711289271293737
+  }
+ },
+ {
+  "id": 497,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "COND. LOS PINTORES",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17221332540753,
+   "lat": -17.711776544367027
+  }
+ },
+ {
+  "id": 500,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "URUBO AVENIDA PRINCIPAL A PORONGO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.233290248913825,
+   "lat": -17.762054803394257
+  }
+ },
+ {
+  "id": 501,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CAMINO VECINAL (COND. URUBO GREEN)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.21995316781303,
+   "lat": -17.74353810497245
+  }
+ },
+ {
+  "id": 502,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "COND, LOS PARQUES III (URUBO)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.22298009406615,
+   "lat": -17.76797248456028
+  }
+ },
+ {
+  "id": 503,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. CASTILLA (PARQUE URBANO OSBALDO MONASTERIO A.)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.2097100198278,
+   "lat": -17.80688058661015
+  }
+ },
+ {
+  "id": 504,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "3° ANILLO EXTERNO (FRETE COLG. SANTO TOMAS DE AQUINO)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20250551109718,
+   "lat": -17.802420591027314
+  }
+ },
+ {
+  "id": 505,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. IBERICA, E/ QUIMOME y PINACAS",
+  "usoId": "1",
+  "position": {
+   "lng": -63.210563665392876,
+   "lat": -17.802820491855652
+  }
+ },
+ {
+  "id": 506,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "4° ANILLO DIAGONAL DE LA RADIAL 17 ½",
+  "usoId": "1",
+  "position": {
+   "lng": -63.21291613427859,
+   "lat": -17.804875068879415
+  }
+ },
+ {
+  "id": 507,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV DOBLE VIA A LA GUARDIA  Esquina SAN MIGUEL (MULTIPARTES)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20639482349935,
+   "lat": -17.809971658682592
+  }
+ },
+ {
+  "id": 508,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV CASTILLA ESQ. LAS PALMAS (HOTEL SOHO)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20624174229748,
+   "lat": -17.80395449098113
+  }
+ },
+ {
+  "id": 509,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV IBERICA frente a  MINI SUPER MACARENA y C/IPIAS",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20698904310901,
+   "lat": -17.80636308982308
+  }
+ },
+ {
+  "id": 510,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. PIRAI y C/ EL TINTO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.21328895077983,
+   "lat": -17.79688812000326
+  }
+ },
+ {
+  "id": 511,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. PIRAI y C/ GORGOTOQUIS",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20866222463919,
+   "lat": -17.795840118481458
+  }
+ },
+ {
+  "id": 512,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/ CAPARUS ESQ. C/ LAGUNA ORION",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20595854032789,
+   "lat": -17.798322952739504
+  }
+ },
+ {
+  "id": 513,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "4° ANILLO a 1 Cuadra de la DOBLE VIA A LA GUARDIA (HIPERMAXI)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20922588969767,
+   "lat": -17.810263022422667
+  }
+ },
+ {
+  "id": 514,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CALLE BIBOSI y 3° ANILLO EXTERNO (FEXPO)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.20637999014111,
+   "lat": -17.78348293162408
+  }
+ },
+ {
+  "id": 515,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "4° ANILLO QUINTA  MUNICIPAL DIAGONAL A RADIAL 21",
+  "usoId": "1",
+  "position": {
+   "lng": -63.216624692360504,
+   "lat": -17.778209181420507
+  }
+ },
+ {
+  "id": 516,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "4° ANILLO QUINTA MUNICIPAL (ZONA DE PROTECION ECOLOGICA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.21744085415029,
+   "lat": -17.779815229504447
+  }
+ },
+ {
+  "id": 517,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV 3° ANILLO INTERNO frente (UTEPSA)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20018733419008,
+   "lat": -17.76792353668396
+  }
+ },
+ {
+  "id": 518,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AVENIDA S/N (BODEGAS SAN JORGE)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13697370922385,
+   "lat": -17.70906152131487
+  }
+ },
+ {
+  "id": 519,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/ MONS. FRANCISCO J. ALDAZABAL (RED MUNICIPAL SALUD CENTRO)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18510598814484,
+   "lat": -17.75516029780665
+  }
+ },
+ {
+  "id": 520,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "falta verificar",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17545236544621,
+   "lat": -17.769639461287856
+  }
+ },
+ {
+  "id": 521,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "3° ANILLO INTERNO (CAJA DE SALUD DE CAMINOS)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1550825987,
+   "lat": -17.7755286197
+  }
+ },
+ {
+  "id": 522,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. SANTOS DUMONTS y ESQ AV. 16 DE NOVIENBRE (LA CURVA)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.179902567277786,
+   "lat": -17.840794710870338
+  }
+ },
+ {
+  "id": 523,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "COND. SEVILLA EL BOSQUE",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1431076369629,
+   "lat": -17.678243540539604
+  }
+ },
+ {
+  "id": 525,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "A TRES CUADRAS DEL POZO 58 ZONA NORTE",
+  "usoId": "1",
+  "position": {
+   "lng": -63.164112663965,
+   "lat": -17.69560684364019
+  }
+ },
+ {
+  "id": 526,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL CORONADO (MEGALABS BOLIVIA S.R.L.)",
+  "usoId": "2",
+  "position": {
+   "lng": -63.147394532,
+   "lat": -17.6725602034
+  }
+ },
+ {
+  "id": 527,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CALLE CAPARUS",
+  "usoId": "1",
+  "position": {
+   "lng": -63.21318107235583,
+   "lat": -17.799713785004805
+  }
+ },
+ {
+  "id": 528,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/GENERAL AGUSTIN SAAVEDRA Esq. ORURO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17220046078862,
+   "lat": -17.7891552311018
+  }
+ },
+ {
+  "id": 529,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/MANUEL IGNACIO SALVATIERRA Esq. CHUQUISACA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.179808746672286,
+   "lat": -17.78860089706055
+  }
+ },
+ {
+  "id": 530,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/BALLIVIAN Esq. TARIJA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17587394997809,
+   "lat": -17.784360246535076
+  }
+ },
+ {
+  "id": 531,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CALLE CHUQUISACA ENTRE IRALA Y SAAVEDRA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17966803242086,
+   "lat": -17.79158840977847
+  }
+ },
+ {
+  "id": 532,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/ SUCRE ESQ. CHUQUISACA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1804018286,
+   "lat": -17.7835806113
+  }
+ },
+ {
+  "id": 533,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Carretera al norte entre 7° y 8° anillo",
+  "usoId": "1",
+  "position": {
+   "lng": -63.164528480933356,
+   "lat": -17.723179051326113
+  }
+ },
+ {
+  "id": 536,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV-3 MzA 26, OCTAVA DIVISION DEL EJERCITO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16723826973148,
+   "lat": -17.776404858289496
+  }
+ },
+ {
+  "id": 537,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL EMBOL COCA COLA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.134447455973195,
+   "lat": -17.748635440094894
+  }
+ },
+ {
+  "id": 538,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL EMBOL COCA COLA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13585223327963,
+   "lat": -17.74736301228377
+  }
+ },
+ {
+  "id": 539,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL EMBOL COCA COLA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13545533556652,
+   "lat": -17.746718509884627
+  }
+ },
+ {
+  "id": 540,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL 5° ANILLO (INTI puerta tracera)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13773534025856,
+   "lat": -17.755475566795802
+  }
+ },
+ {
+  "id": 541,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL 5° ANILLO (AMERICAN CHEMICAL)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14312040156979,
+   "lat": -17.75403570904179
+  }
+ },
+ {
+  "id": 542,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL LATINOAMERICANO (SIKA) UI.06 MZ.11",
+  "usoId": "1",
+  "position": {
+   "lng": -63.113994845122775,
+   "lat": -17.535500781601726
+  }
+ },
+ {
+  "id": 543,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CARRETERA COTOCA 9° ANILLO (TROPICO, AL PIE DEL PUENTE A COTOCA)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.08681054594824,
+   "lat": -17.76494237098844
+  }
+ },
+ {
+  "id": 544,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. 4° ANILLO FERIA BARIO LINDO (PROMAYOR BLOQUE 4)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15019702798654,
+   "lat": -17.78977779688241
+  }
+ },
+ {
+  "id": 545,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. CRISTO EL REDENTOR - INGRESO A LA PRADERA (COND VERSALLES)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16873703139286,
+   "lat": -17.699265785630075
+  }
+ },
+ {
+  "id": 546,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CLINICA METROPOLITANA DE LAS AMERICAS",
+  "usoId": "1",
+  "position": {
+   "lng": -63.162987746658196,
+   "lat": -17.73414260329924
+  }
+ },
+ {
+  "id": 547,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. BENI y 6° ANILLO (CLINICA METROPOLITANA)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16223374544084,
+   "lat": -17.73477594785584
+  }
+ },
+ {
+  "id": 548,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. BENI y 6° ANILLO (CLINICA METROPOLITANA)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16385620952968,
+   "lat": -17.734919221786676
+  }
+ },
+ {
+  "id": 549,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CALLE MANUEL J. LARA (MERCADO 12 DE OCTUBRE)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.179487201983285,
+   "lat": -17.754520339761438
+  }
+ },
+ {
+  "id": 550,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV OVIDIO BARBERY ESQ. P. MIGUEL AREIGE (FERRETERIA BELEN)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18783910261012,
+   "lat": -17.755367171376815
+  }
+ },
+ {
+  "id": 551,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CALLE ESPAÑA ENTRE RAFAEL PEÑA Y CUELLAR",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18520641165321,
+   "lat": -17.77901322434361
+  }
+ },
+ {
+  "id": 552,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "COLEGIO POLY VILLAROEL (ZONA SUR-FONVI)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13193477517347,
+   "lat": -17.87217037060867
+  }
+ },
+ {
+  "id": 553,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. OMAR CHAVEZ ESQ. GONZALO SOLIZ DE OLGUIN",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18632040448132,
+   "lat": -17.79554965214357
+  }
+ },
+ {
+  "id": 554,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "URUBO RUTA A PORONGO (FELCC)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.22433961711949,
+   "lat": -17.76173934856555
+  }
+ },
+ {
+  "id": 555,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CALLE BARACHAVI Y ARUMA URBARI",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19505082192382,
+   "lat": -17.798053927618252
+  }
+ },
+ {
+  "id": 556,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. CAÑOTO ESQ. MONSEÑOR SALVATIERRA 1° ANILLO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.187154283243096,
+   "lat": -17.790552392932618
+  }
+ },
+ {
+  "id": 557,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. CAÑOTO ESQ. ISABEL LA CATOLICA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.187684883143085,
+   "lat": -17.788627615813432
+  }
+ },
+ {
+  "id": 558,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Hernando Sanabria 3°Anillo Int. l Mercado 4 de Nov(ZONA PARQUE)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20311330551371,
+   "lat": -17.777823782557608
+  }
+ },
+ {
+  "id": 559,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "VILLA BRIGIDA C/ROMAN (COND. EQUIPETROL NORTE)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.196202815927315,
+   "lat": -17.757393319512996
+  }
+ },
+ {
+  "id": 560,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "URUBO COND. LOMAS DEL BOSQUE",
+  "usoId": "2",
+  "position": {
+   "lng": -63.243009131649124,
+   "lat": -17.76495083561052
+  }
+ },
+ {
+  "id": 561,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "URUBO SOBRE CAMINO A PORONGO (COND. VILLAGE )",
+  "usoId": "1",
+  "position": {
+   "lng": -63.248134496421656,
+   "lat": -17.777376384570594
+  }
+ },
+ {
+  "id": 562,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. 4° ANILLO ENTRANDO ½  CUADRA CONSULADO CHINO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20421337414537,
+   "lat": -17.764793292226262
+  }
+ },
+ {
+  "id": 563,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "ALAMEDA POTOSI ESQ. GENERAL SAAVEDRA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.175990217696665,
+   "lat": -17.789976667817356
+  }
+ },
+ {
+  "id": 564,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CALLE GENERAL SAAVEDRA ESQ. LA PAZ",
+  "usoId": "1",
+  "position": {
+   "lng": -63.178225774932216,
+   "lat": -17.790563799153805
+  }
+ },
+ {
+  "id": 565,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CALLE CHARCA ESQ AVAROA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17522448437972,
+   "lat": -17.779942605702182
+  }
+ },
+ {
+  "id": 566,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CALLE BOLIVAR ENTRE QUIJARRO Y AROMA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17805147181882,
+   "lat": -17.78243301313235
+  }
+ },
+ {
+  "id": 567,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "AV. ARGAMOSA ENTRE ÑUFLO DE CHAVEZ Y BALLIVIAN",
+  "usoId": "1",
+  "position": {
+   "lng": -63.172173468055306,
+   "lat": -17.7844398309415
+  }
+ },
+ {
+  "id": 568,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "CALLE BALLIVIAN ESQ. CHUQUISACA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18019102660158,
+   "lat": -17.784747159123327
+  }
+ },
+ {
+  "id": 574,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/ SANTA BARBARA  Y FLORIDA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18565214130266,
+   "lat": -17.781961662355933
+  }
+ },
+ {
+  "id": 585,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "UV-CV Mza 123, C/ WARNES y TARIJA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.175426193142,
+   "lat": -17.78588223146876
+  }
+ },
+ {
+  "id": 588,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV. 108 MZ.51 MERCADO LA CUCHILLA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20149257086975,
+   "lat": -17.82588910287589
+  }
+ },
+ {
+  "id": 589,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "FRIGORIFICO MUNICIPAL PAMPA DE LA ISLA\nUV.141A MZ. 39",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1289151036175,
+   "lat": -17.77238344414254
+  }
+ },
+ {
+  "id": 590,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13916054970042,
+   "lat": -17.769557178415177
+  }
+ },
+ {
+  "id": 591,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV, 4TO ANILLO Y AV, MUTUALISTA \"ABT\"",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15520855196007,
+   "lat": -17.755055920227946
+  }
+ },
+ {
+  "id": 592,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV, 4TO ANILLO Y AV, MUTUALISTA \"ABT\"",
+  "usoId": "1",
+  "position": {
+   "lng": -63.156077405040065,
+   "lat": -17.755453020835663
+  }
+ },
+ {
+  "id": 593,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/ JUAN SARRAGA CAMPOS - COMERCIAL MAQUIO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14993312382153,
+   "lat": -17.78807532238456
+  }
+ },
+ {
+  "id": 594,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV, 4TO ANILLO - FRENTE A SUCURSAL ALMACENES SAGUAPAC",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14731995902783,
+   "lat": -17.77402211571317
+  }
+ },
+ {
+  "id": 595,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "ZONA SUR - MERCADO PRIMAVERA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16417727055258,
+   "lat": -17.823224117775627
+  }
+ },
+ {
+  "id": 596,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C/ HORACIO RIOS - COL, ARQUITECTOS DE BOLIVIA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.170856645534336,
+   "lat": -17.774365847323974
+  }
+ },
+ {
+  "id": 597,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "ZONA SUR - BARRIO EL PALMAR",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15678003417444,
+   "lat": -17.84349216929712
+  }
+ },
+ {
+  "id": 598,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "DOBLE VIA LA GUARDIA - 6TO ANILLO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.22250797792444,
+   "lat": -17.820092070549844
+  }
+ },
+ {
+  "id": 599,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV, ALEMANA Y 6TO ANILLO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.153716617383886,
+   "lat": -17.73739038668516
+  }
+ },
+ {
+  "id": 600,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "ZONA SUR - AV, SANTOS DUMONT 7MO ANILLO MERCADO SCZ SUR",
+  "usoId": "1",
+  "position": {
+   "lng": -63.181559402517294,
+   "lat": -17.851390012800255
+  }
+ },
+ {
+  "id": 601,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL 6TO  ANILLO - MAXIKING",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14351999558113,
+   "lat": -17.74341114458992
+  }
+ },
+ {
+  "id": 602,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PARQUE INDUSTRIAL 6TO  ANILLO - HIPERMAXI",
+  "usoId": "1",
+  "position": {
+   "lng": -63.144140790742014,
+   "lat": -17.742993365595286
+  }
+ },
+ {
+  "id": 604,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV. 241 MZ. AV (MERCADO AMBORO SUR)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.137038348180724,
+   "lat": -17.866827236785763
+  }
+ },
+ {
+  "id": 605,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV. PI MZ. 54 HIPERMAXI 6TO ANILLO ZONA CAMBODROMO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1440268324997,
+   "lat": -17.74175241236893
+  }
+ },
+ {
+  "id": 606,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "HIDRANTE AGOSTO 2022 UV.P.I. MZ 47 EMPRESA INPASTAS S.A.",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13918690035426,
+   "lat": -17.74828444224789
+  }
+ },
+ {
+  "id": 607,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "EMPRESA EMPACAR SA. UV.PI. MZ.45",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13608154799426,
+   "lat": -17.751198765007317
+  }
+ },
+ {
+  "id": 608,
+  "uso": "Publico",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "UV-107 MZ.34 LOTE 21, RADIAL 13",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17664218337238,
+   "lat": -17.829564245897426
+  }
+ },
+ {
+  "id": 610,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV. 308 MZ. 6  EMPRESA MARELLI",
+  "usoId": "2",
+  "position": {
+   "lng": -63.06440495615709,
+   "lat": -17.743809582467225
+  }
+ },
+ {
+  "id": 611,
+  "uso": "Privado",
+  "tipoId": "SUB",
+  "tipo": "Subterraneo",
+  "ubicacion": "UV. 308 MZ. 6 EMPRESA MARELLI",
+  "usoId": "2",
+  "position": {
+   "lng": -63.06495693936128,
+   "lat": -17.74403554765461
+  }
+ },
+ {
+  "id": 612,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV. UPU 6B MZ. 2 CONDOMINIO LOS PARQUES DEL URUBO 3",
+  "usoId": "2",
+  "position": {
+   "lng": -63.224271670894694,
+   "lat": -17.76341137302884
+  }
+ },
+ {
+  "id": 613,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV. UPU 6B MZ. AV CONDOMINIO LOS PARQUES DEL URUBO 3",
+  "usoId": "2",
+  "position": {
+   "lng": -63.22556078485758,
+   "lat": -17.76412288372238
+  }
+ },
+ {
+  "id": 614,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV. UPU 6B MZ. 5 CONDOMINIO LOS PARQUE DEL URUBO 3",
+  "usoId": "2",
+  "position": {
+   "lng": -63.22493162943903,
+   "lat": -17.764925933095093
+  }
+ },
+ {
+  "id": 615,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV. S1-4 MZ. A23 \"PARQUE EMPRESARIAL CORONADO 1\"",
+  "usoId": "2",
+  "position": {
+   "lng": -63.15395123550102,
+   "lat": -17.676813194336017
+  }
+ },
+ {
+  "id": 616,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV. S1-4 MZ AV. \"PAREQUE EMPRESARIAL CORONADO 1\"",
+  "usoId": "2",
+  "position": {
+   "lng": -63.152023124231356,
+   "lat": -17.674719550530945
+  }
+ },
+ {
+  "id": 617,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV. PI MZ. 54 \"EMPRESA \"CERVECERIA LA UNION\"",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14101098008662,
+   "lat": -17.74127386684157
+  }
+ },
+ {
+  "id": 623,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV. PI MZ. 51M2 EMPRESA \"EMBOL\"",
+  "usoId": "1",
+  "position": {
+   "lng": -63.132861861242844,
+   "lat": -17.747442904908862
+  }
+ },
+ {
+  "id": 624,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV-37 Mza 30, 4° ANILLO PLASHOGAR SRL",
+  "usoId": "1",
+  "position": {
+   "lng": -63.171708369224284,
+   "lat": -17.750796568311962
+  }
+ },
+ {
+  "id": 650,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CONDOMINIO COIMBRA UV UPU 22 MZ A.V.",
+  "usoId": "2",
+  "position": {
+   "lng": -63.234450591580156,
+   "lat": -17.744043809088588
+  }
+ },
+ {
+  "id": 653,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Av. Marcelo Terceros Banzer 3er Anillo Externo.",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20176316486587,
+   "lat": -17.766844668188476
+  }
+ },
+ {
+  "id": 656,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "MERCADO EL FUERTE UV. 168 MZ. 20",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14751982675728,
+   "lat": -17.846405383559226
+  }
+ },
+ {
+  "id": 657,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AL MACENES HIPERMAXI UV. PI MZS. 40A - 40B",
+  "usoId": "1",
+  "position": {
+   "lng": -63.133654479006175,
+   "lat": -17.77249287470356
+  }
+ },
+ {
+  "id": 658,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "ALMACENES HIPERMAXI UV. PI MZ. 40A- 41",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13443623361407,
+   "lat": -17.772988943052308
+  }
+ },
+ {
+  "id": 659,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "JARDINES DEL URUBO UV. UPU 5 MZ. 6",
+  "usoId": "2",
+  "position": {
+   "lng": -63.218330204657484,
+   "lat": -17.762547389711703
+  }
+ },
+ {
+  "id": 660,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV. 213 MZ. 4 CERCA DE UNIVERSIDAD CATOLICA BOLIVIANA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14642862833217,
+   "lat": -17.69528553107556
+  }
+ },
+ {
+  "id": 661,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "MERCADO LAS PALMERAS UV. 215 MZ. AV",
+  "usoId": "1",
+  "position": {
+   "lng": -63.145686203518444,
+   "lat": -17.68771038762869
+  }
+ },
+ {
+  "id": 662,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV. JPNOR 3 MZ. 3",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15829155079729,
+   "lat": -17.593824057093407
+  }
+ },
+ {
+  "id": 663,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CONDOMINIO LA RIVIERA UV. S1-1 MZ. U9",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1294865049203,
+   "lat": -17.692274782047324
+  }
+ },
+ {
+  "id": 664,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CONDOMINIO LA RIVIERA I UV. S1-1 MZ. AV",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13051966689968,
+   "lat": -17.696181367912345
+  }
+ },
+ {
+  "id": 665,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "C. FLORIDA MERCADO \"FLORIDA\"",
+  "usoId": "1",
+  "position": {
+   "lng": -63.187761865654075,
+   "lat": -17.782051437644654
+  }
+ },
+ {
+  "id": 666,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "8VO ANILLO AV. CANAL PERO VELEZ CONDOMINIO HOLIDAY",
+  "usoId": "1",
+  "position": {
+   "lng": -63.177520517063755,
+   "lat": -17.713023673362432
+  }
+ },
+ {
+  "id": 667,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV. S-1 MZ. 27",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13369097384587,
+   "lat": -17.699037190091843
+  }
+ },
+ {
+  "id": 668,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CONDOMINIO BARCELO",
+  "usoId": "2",
+  "position": {
+   "lng": -63.16178963475315,
+   "lat": -17.68952269620331
+  }
+ },
+ {
+  "id": 669,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV. 15 MZ. 57 EDIFICIO MACORORO 13-14",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17859981984871,
+   "lat": -17.762948425823524
+  }
+ },
+ {
+  "id": 670,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "FERIA BARRIO LINDO UV. ED MZ.E",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14840563877264,
+   "lat": -17.788453274974405
+  }
+ },
+ {
+  "id": 671,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CONDOMINIO SIGMA UV ET 27",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17281147955328,
+   "lat": -17.713964233844855
+  }
+ },
+ {
+  "id": 672,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "MERCADO LOS POZOS C. QUIJARRO ENTRE SUAREZ ARANA Y CABALLERO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17796423653606,
+   "lat": -17.778867567947096
+  }
+ },
+ {
+  "id": 673,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "FRENTE A MERCADO VILLA FATIMA C. EL TORNO ENTRE QUIRUSILLA Y TAJIBO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.202339912867764,
+   "lat": -17.813192466714064
+  }
+ },
+ {
+  "id": 674,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "HOSPITAL BAJIO DEL ORIENTE",
+  "usoId": "1",
+  "position": {
+   "lng": -63.2094457774053,
+   "lat": -17.831198080079226
+  }
+ },
+ {
+  "id": 675,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "DENTRO DE ALMACEN CENTRAL SAGUAPAC",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14594948759248,
+   "lat": -17.77392135246336
+  }
+ },
+ {
+  "id": 676,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "EMPRESA FERROTODO SOBRE 4TO ANILLO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.152480115858864,
+   "lat": -17.7589140568526
+  }
+ },
+ {
+  "id": 677,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "DENTRO DE ALMACEN CENTRAL SAGUAPAC",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14636279142842,
+   "lat": -17.774490822325063
+  }
+ },
+ {
+  "id": 678,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV.UPU 25 POZO JDU3",
+  "usoId": "1",
+  "position": {
+   "lng": -63.23374968530646,
+   "lat": -17.755037740059496
+  }
+ },
+ {
+  "id": 679,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Burger King Av Banzer",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17706757973153,
+   "lat": -17.755022544072983
+  }
+ },
+ {
+  "id": 682,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Calle  RIO CUÑUCO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.167594641476775,
+   "lat": -17.754995779651896
+  }
+ },
+ {
+  "id": 683,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "3ER ANILLO EXTERNO NUEVO COMERCIAL MUTUALISTA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16297177303209,
+   "lat": -17.76135430621119
+  }
+ },
+ {
+  "id": 684,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "3° ANILLO EXT. entre AV BANZER y BENI",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17681433104895,
+   "lat": -17.75788123479505
+  }
+ },
+ {
+  "id": 685,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV-37 Mza AV calle 3 Oeste B. Hamacas",
+  "usoId": "1",
+  "position": {
+   "lng": -63.174134205437205,
+   "lat": -17.754855566898293
+  }
+ },
+ {
+  "id": 686,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV-113 COND. LE PARC ALTIMA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.218984127568156,
+   "lat": -17.78701195490793
+  }
+ },
+ {
+  "id": 687,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "MERCADO JARDINES DEL SUR",
+  "usoId": "1",
+  "position": {
+   "lng": -63.05694028785171,
+   "lat": -17.902250017981796
+  }
+ },
+ {
+  "id": 688,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "MERCADO HIPERMAXI RADIAL 26 UV. 63 MZ. 75A",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18526777153132,
+   "lat": -17.74999090054694
+  }
+ },
+ {
+  "id": 689,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CARRETERA AL NORTE EMPRESA \"SACI\" UV. 206W",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15896325237294,
+   "lat": -17.624818279622172
+  }
+ },
+ {
+  "id": 690,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. VIRGEN DE LUJAN 6TO ANILLO UV. 151 MZ. 41",
+  "usoId": "1",
+  "position": {
+   "lng": -63.12871323493336,
+   "lat": -17.75171365254272
+  }
+ },
+ {
+  "id": 691,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "COMERCIAL COPACABANA UV. 80 MZ. 1D",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1469277411135,
+   "lat": -17.789684981287134
+  }
+ },
+ {
+  "id": 692,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. BRASIL 3ER ANILLO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.155750789905404,
+   "lat": -17.785573121673334
+  }
+ },
+ {
+  "id": 693,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "FUNDACION BAUTISTA VIDA NUEVA UV. 106 MZ. 35",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17557592059706,
+   "lat": -17.82551926080165
+  }
+ },
+ {
+  "id": 694,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. EL PARAISO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.163736096411206,
+   "lat": -17.69144082616666
+  }
+ },
+ {
+  "id": 695,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV-INORT12 Mza 3, cerca a PTAR (proyecto) Noroeste (Municipio Warnes)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18625146374922,
+   "lat": -17.603504892307686
+  }
+ },
+ {
+  "id": 696,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV. 190MC MZ-36 A UNA CUADRA DE POZO SND 2",
+  "usoId": "1",
+  "position": {
+   "lng": -63.02353053767362,
+   "lat": -17.807917596387572
+  }
+ },
+ {
+  "id": 697,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "MERCADO MONUMENTAL UV. ET2W",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15968519596885,
+   "lat": -17.603199890327513
+  }
+ },
+ {
+  "id": 698,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV-59 Mza 61, 4° ANILLO AV. LA SALLE (CANAL ISUTO)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19232230844154,
+   "lat": -17.752532287360616
+  }
+ },
+ {
+  "id": 699,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV-38 Mza 40, COL. SAINT GEORGE, AV. ALEMANA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16464940741521,
+   "lat": -17.753042997541808
+  }
+ },
+ {
+  "id": 700,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV-38 Mza 6, AV. ALEMANA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16688513936343,
+   "lat": -17.758800175923987
+  }
+ },
+ {
+  "id": 701,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV-59 Mza 13, AV. SAN MARTIN BMSC (FRENTE FIDALGA)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19825134587898,
+   "lat": -17.760905323324128
+  }
+ },
+ {
+  "id": 702,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV-59 Mza 1B, 3° ANILLO EXTERNO y C/ DR. VICTOR PINTO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.194663991908335,
+   "lat": -17.76195771985286
+  }
+ },
+ {
+  "id": 703,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Est. Ferroviaria Guaracachi (area descarga)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.133944990811436,
+   "lat": -17.782787167858267
+  }
+ },
+ {
+  "id": 704,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV-59 Mza 32, ED. GARDEN EQUIPETROL",
+  "usoId": "1",
+  "position": {
+   "lng": -63.19414032285516,
+   "lat": -17.756043372574283
+  }
+ },
+ {
+  "id": 705,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV-59 Mza 53, AV. SAN MARTIN, HIPERMAXI",
+  "usoId": "1",
+  "position": {
+   "lng": -63.20055601079138,
+   "lat": -17.757323285972053
+  }
+ },
+ {
+  "id": 706,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV-59 Mza 21, B/ EQUIPETROL NORTE GREEN TOWER",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1975909643661,
+   "lat": -17.75958695742339
+  }
+ },
+ {
+  "id": 707,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Urb. Mapaiso Norte",
+  "usoId": "1",
+  "position": {
+   "lng": -63.11412156680879,
+   "lat": -17.619056256046374
+  }
+ },
+ {
+  "id": 708,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "DENTRO DE PREDIOS DE FERIA EXPOSICION",
+  "usoId": "2",
+  "position": {
+   "lng": -63.2074671940676,
+   "lat": -17.78484127278984
+  }
+ },
+ {
+  "id": 709,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "FERIA EXPOSICION",
+  "usoId": "2",
+  "position": {
+   "lng": -63.20969236908119,
+   "lat": -17.785314570055263
+  }
+ },
+ {
+  "id": 710,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "MERCADO MONUMENTAL UV. ET4W",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15961439972915,
+   "lat": -17.59549484905329
+  }
+ },
+ {
+  "id": 711,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "FERIA BARRIO LINDO - COMERCIAL EL TILUCHI",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15433619818474,
+   "lat": -17.789197546288076
+  }
+ },
+ {
+  "id": 712,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "ALMACENES SAGUAPAC",
+  "usoId": "2",
+  "position": {
+   "lng": -63.146612190650785,
+   "lat": -17.774208516227603
+  }
+ },
+ {
+  "id": 713,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "COLEGIO NACIONAL FLORIDA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18062484306356,
+   "lat": -17.789901075482245
+  }
+ },
+ {
+  "id": 714,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "PILAT ACEROS AREQUIPA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1232551256787,
+   "lat": -17.52388995145791
+  }
+ },
+ {
+  "id": 715,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "FUNDACIÓN UPSA (Parque Industrial)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14591120885963,
+   "lat": -17.760661722081892
+  }
+ },
+ {
+  "id": 716,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV-38 MZ-39A RESTAURANTE PURO MAR",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1684724988906,
+   "lat": -17.75117054360379
+  }
+ },
+ {
+  "id": 717,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "3° anillo Ext. Calle Rio Jipa (SUPERMERCADO TIA)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17261559712203,
+   "lat": -17.758117955256786
+  }
+ },
+ {
+  "id": 718,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": null,
+  "usoId": "1",
+  "position": {
+   "lng": -63.147489928405236,
+   "lat": -17.777744336098333
+  }
+ },
+ {
+  "id": 720,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. PREFECTO RIVAS",
+  "usoId": "1",
+  "position": {
+   "lng": -63.1903334463255,
+   "lat": -17.809165670718716
+  }
+ },
+ {
+  "id": 721,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "ZONA GRAN PAITITI UV. PNOR 01 MZ. 4",
+  "usoId": "1",
+  "position": {
+   "lng": -63.172595018407954,
+   "lat": -17.551836326981903
+  }
+ },
+ {
+  "id": 725,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV BENI Y CALLE CHICHAPI",
+  "usoId": "1",
+  "position": {
+   "lng": -63.176368091595094,
+   "lat": -17.764801156436906
+  }
+ },
+ {
+  "id": 726,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": null,
+  "usoId": "1",
+  "position": {
+   "lng": -63.19586953316894,
+   "lat": -17.801171134198036
+  }
+ },
+ {
+  "id": 727,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "3° ANILLO y AV. GRIGOTA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.198751504348444,
+   "lat": -17.804342838952948
+  }
+ },
+ {
+  "id": 728,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV. 450 MZ. ET09 EMPRESA GRAMAR",
+  "usoId": "1",
+  "position": {
+   "lng": -63.11929442679369,
+   "lat": -17.6826757427026
+  }
+ },
+ {
+  "id": 729,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV. 450 MZ. ET09 EMPRESA GRAMAR",
+  "usoId": "1",
+  "position": {
+   "lng": -63.11762129827316,
+   "lat": -17.681618658933612
+  }
+ },
+ {
+  "id": 730,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV. PI MZ. PI36A EMPRESA GRAMAR",
+  "usoId": "1",
+  "position": {
+   "lng": -63.144655950299295,
+   "lat": -17.74983834538017
+  }
+ },
+ {
+  "id": 731,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV ESCUADRON VELASCO ESQ. MANUELA VELASCO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.191055317572214,
+   "lat": -17.802025017680574
+  }
+ },
+ {
+  "id": 732,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CALLE LOS LIMO Y COLEGIO BUTISTA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17248271136086,
+   "lat": -17.761487108742063
+  }
+ },
+ {
+  "id": 734,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "4to Anillo entre Av. Paraguá y Av. Mutualista \"NIBOL\"",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15350760603574,
+   "lat": -17.757686318187215
+  }
+ },
+ {
+  "id": 735,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "NULLCONDOMINIO LOS BOSQUES RESORT UV. 338A",
+  "usoId": "1",
+  "position": {
+   "lng": -63.183542202146704,
+   "lat": -17.692617215985354
+  }
+ },
+ {
+  "id": 736,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV LOS CUSIS FRENTE AL COLEGIO BRITANICO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17369031256022,
+   "lat": -17.764756168993536
+  }
+ },
+ {
+  "id": 737,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. ALEMANA ENTRE CALLE SAYEYE Y MARAYAU",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16925790467081,
+   "lat": -17.764815766606787
+  }
+ },
+ {
+  "id": 739,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "Cuarto Anillo (frente Caja Petrolera)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.147301493510795,
+   "lat": -17.785433042469347
+  }
+ },
+ {
+  "id": 740,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV-PI Mza 31 Emp. Emacruz",
+  "usoId": "1",
+  "position": {
+   "lng": -63.14732409046423,
+   "lat": -17.759408207901178
+  }
+ },
+ {
+  "id": 741,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "ZONA NORTE UV 341 MZ 32, CERCA A CONDOMINIO ASAI NORTE - BODEGAS GUARDATODO",
+  "usoId": "1",
+  "position": {
+   "lng": -63.17357261383927,
+   "lat": -17.70004627515667
+  }
+ },
+ {
+  "id": 743,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. VIRGEN DE COTOCA 5TO ANILLO UV ET58 MZ 1 - ALBO SA",
+  "usoId": "1",
+  "position": {
+   "lng": -63.12905004653258,
+   "lat": -17.773047546037482
+  }
+ },
+ {
+  "id": 744,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. G77 + CHINA UV 450 MZ ET4 - TUMPAR LTDA.",
+  "usoId": "2",
+  "position": {
+   "lng": -63.11807218285048,
+   "lat": -17.685143449423876
+  }
+ },
+ {
+  "id": 745,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. G77 + CHINA UV 450 MZ ET4 - AIYING YAN",
+  "usoId": "2",
+  "position": {
+   "lng": -63.119216131916374,
+   "lat": -17.68345085323258
+  }
+ },
+ {
+  "id": 746,
+  "uso": "Privado",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CALLE PARALELA A AV. G77 + CHINA UV 450 MZ ET9 - QINGFU GAO",
+  "usoId": "2",
+  "position": {
+   "lng": -63.11925123744082,
+   "lat": -17.67926313992959
+  }
+ },
+ {
+  "id": 747,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "INGRESO POSTERIOR PTAR PARQUE INDUSTRIAL",
+  "usoId": "1",
+  "position": {
+   "lng": -63.12187490363591,
+   "lat": -17.73865429803248
+  }
+ },
+ {
+  "id": 748,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CALLE LA RIVA ESQ. VELASCO (UNIDAD EDUCATIVA CRISTO REY)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.18267806244016,
+   "lat": -17.791466809154656
+  }
+ },
+ {
+  "id": 749,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "4° ANILLO ENTRE RADIAL 23 Y AV. SAN MARTIN - CONDOMINIO LA RIVIERA.",
+  "usoId": "1",
+  "position": {
+   "lng": -63.202151360828786,
+   "lat": -17.760328834099294
+  }
+ },
+ {
+  "id": 750,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "CARRETERA SANTA CRUZ WARNES (MAPAIZO GOL)",
+  "usoId": "1",
+  "position": {
+   "lng": -63.15871197293008,
+   "lat": -17.621086905978885
+  }
+ },
+ {
+  "id": 753,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UV PI MZ 12 PARQUE INDUSTRIAL 6to. ANILLO INDUSTRIAS LURI.",
+  "usoId": "1",
+  "position": {
+   "lng": -63.13957300777723,
+   "lat": -17.744867413496046
+  }
+ },
+ {
+  "id": 761,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "AV. CRISTO REDENTOR ENTRE 8vo Y 9no ANILLO \"BOLTRAC\"",
+  "usoId": "1",
+  "position": {
+   "lng": -63.16046212226556,
+   "lat": -17.710708609518342
+  }
+ },
+ {
+  "id": 762,
+  "uso": "Publico",
+  "tipoId": "COL",
+  "tipo": "Columna",
+  "ubicacion": "UPU 39 MZ AV URBANIZACIÓN FLORIDA II",
+  "usoId": "1",
+  "position": {
+   "lng": -63.24480912333623,
+   "lat": -17.75521092054676
+  }
+ }
+]

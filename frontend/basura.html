@@ -107,8 +107,9 @@ async function api(path, opts = {}) {
     if (path.startsWith('/reports/basura')) return { json: async () => [...DB].sort((a, b) => new Date(b.created_at) - new Date(a.created_at)) };
     throw new Error('Exportar no está disponible en el modo demo');
   }
-  const headers = { 'Content-Type': 'application/json' };
-  if (session) headers.Authorization = `Bearer ${session.access_token}`;
+  const headers = { 'Content-Type': 'application/json', ...(opts.headers || {}) };
+  const token = localStorage.getItem('ecocruz_token') || session?.access_token;
+  if (token) headers.Authorization = `Bearer ${token}`;
   const res = await fetch(CFG.API_URL + path, { ...opts, headers });
   if (!res.ok) throw new Error((await res.json().catch(() => ({}))).message || `Error ${res.status}`);
   return res;
@@ -191,16 +192,32 @@ function showLogin() {
   $('#app').innerHTML = `<div class="login"><b style="font-size:16px">Acceso de cooperativas de residuos</b><span style="font-size:12px;opacity:.7">Solo para cuentas de cooperativas de residuos. Cada institución gestiona su sección.</span>
     <input type="email" id="em" placeholder="Correo"><input type="password" id="pw" placeholder="Contraseña"><button class="btn pri" id="go">Entrar</button><a class="btn" href="?demo=1" style="text-align:center;text-decoration:none">Ver en modo demo (sin cuenta)</a></div>`;
   $('#go').onclick = async () => {
-    if (!sb) return toast('Falta configurar Supabase en config.js');
-    const { data, error } = await sb.auth.signInWithPassword({ email: $('#em').value, password: $('#pw').value });
-    if (error) return toast(`${error.message}`);
-    session = data.session;
+    const email = $('#em').value.trim(), password = $('#pw').value;
+    let logged = false;
+    try {
+      const r = await fetch(CFG.API_URL + '/api/auth/login', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, password }),
+      });
+      if (r.ok) {
+        const d = await r.json();
+        localStorage.setItem('ecocruz_token', d.access_token);
+        session = { access_token: d.access_token };
+        logged = true;
+      }
+    } catch {}
+    if (!logged) {
+      if (!sb) return toast('Credenciales inválidas o backend sin conexión');
+      const { data, error } = await sb.auth.signInWithPassword({ email, password });
+      if (error) return toast(`${error.message}`);
+      session = data.session;
+    }
     try { me = await (await api('/reports/me')).json(); } catch { me = null; }
-    if (!me || !me.sections.includes('basura')) { await sb.auth.signOut(); session = null; return toast('Esta cuenta no gestiona basura'); }
+    if (!me || !me.sections.includes('basura')) { localStorage.removeItem('ecocruz_token'); await sb?.auth.signOut(); session = null; return toast('Esta cuenta no gestiona basura'); }
     showPanel();
   };
 }
-$('#btnOut').onclick = async () => { clearInterval(timer); await sb?.auth.signOut(); session = null; me = null; showLogin(); };
+$('#btnOut').onclick = async () => { clearInterval(timer); localStorage.removeItem('ecocruz_token'); await sb?.auth.signOut(); session = null; me = null; showLogin(); };
 $('#btnSim').onclick = () => {
   const [la, ln] = CFG.MAP_CENTER, n = DB.length;
   DB.push({ id: 'i' + n, description: ['Bolsas junto al contenedor', 'Basural en la esquina', 'Escombros en la vereda'][n % 3], latitude: la + (Math.random() - .5) * .05, longitude: ln + (Math.random() - .5) * .05, created_at: new Date().toISOString(), imageUrl: pic() });
@@ -209,7 +226,14 @@ $('#btnSim').onclick = () => {
 
 (async () => {
   if (DEMO) { me = await (await api('/reports/me')).json(); document.title += ' (DEMO)'; return showPanel(); }
-  if (sb) { const { data } = await sb.auth.getSession(); if (data.session) { session = data.session; try { me = await (await api('/reports/me')).json(); } catch {} if (me?.sections.includes('incendio')) return showPanel(); } }
+  const localTok = localStorage.getItem('ecocruz_token');
+  if (localTok) {
+    session = { access_token: localTok };
+    try { me = await (await api('/reports/me')).json(); } catch { me = null; }
+    if (me?.sections.includes('basura')) return showPanel();
+    localStorage.removeItem('ecocruz_token'); session = null;
+  }
+  if (sb) { const { data } = await sb.auth.getSession(); if (data.session) { session = data.session; try { me = await (await api('/reports/me')).json(); } catch {} if (me?.sections.includes('basura')) return showPanel(); } }
   showLogin();
 })();
 </script>

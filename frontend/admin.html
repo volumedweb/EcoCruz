@@ -119,8 +119,9 @@ async function api(path, opts = {}) {
     }
     DB.find((x) => x.id === id).active = path.endsWith('/activate'); saveDemo(); return { json: async () => ({}) };
   }
-  const headers = { 'Content-Type': 'application/json' };
-  if (session) headers.Authorization = `Bearer ${session.access_token}`;
+  const headers = { 'Content-Type': 'application/json', ...(opts.headers || {}) };
+  const token = localStorage.getItem('ecocruz_token') || session?.access_token;
+  if (token) headers.Authorization = `Bearer ${token}`;
   const res = await fetch(CFG.API_URL + path, { ...opts, headers });
   if (!res.ok) { const e = await res.json().catch(() => ({})); throw new Error([].concat(e.message || `Error ${res.status}`).join(', ')); }
   return res;
@@ -130,6 +131,26 @@ async function api(path, opts = {}) {
 async function loadList() {
   try { items = await (await api('/institutions')).json(); } catch (e) { toast(`${e.message}`); }
   paint();
+  loadRecentReports();
+}
+async function loadRecentReports() {
+  const box = $('#admReports');
+  if (!box) return;
+  if (DEMO) { box.innerHTML = '<tr><td colspan="4" class="empty">Modo demo activo.</td></tr>'; return; }
+  try {
+    const rows = await (await api('/reports/map')).json();
+    const list = Array.isArray(rows) ? rows.slice(0, 25) : [];
+    $('#repCount').textContent = `${rows.length || 0} en base de datos`;
+    box.innerHTML = list.length ? list.map((r) => `
+      <tr>
+        <td><b>${esc((r.type || '').toUpperCase())}</b><div class="hint">${esc(new Date(r.created_at).toLocaleString('es'))}</div></td>
+        <td>${esc(r.description || 'Sin descripción')}<div class="hint">${esc(r.reportedBy || 'Anónimo')}</div></td>
+        <td><span class="state ${r.status === 'RESOLVED' ? 'ok' : 'no'}">${esc(r.status || 'PENDING')}</span></td>
+        <td class="hint">${Number.isFinite(Number(r.latitude)) ? `${Number(r.latitude).toFixed(4)}, ${Number(r.longitude).toFixed(4)}` : '—'}</td>
+      </tr>`).join('') : '<tr><td colspan="4" class="empty">No hay reportes registrados todavía.</td></tr>';
+  } catch (e) {
+    box.innerHTML = `<tr><td colspan="4" class="empty">${esc(e.message || 'No se pudieron cargar los reportes')}</td></tr>`;
+  }
 }
 function paint() {
   const vis = items.filter((i) => filter === 'ALL' || i.role === filter);
@@ -191,6 +212,11 @@ function showPanel() {
     <div class="col"><h2>Instituciones <span class="hint" id="count" style="margin-left:auto"></span></h2>
       <div class="filters">${[['ALL', 'Todas'], ...Object.entries(CATS).map(([k, c]) => [k, `${c.icon} ${c.label}`])].map(([k, v]) => `<button class="btn" data-f="${k}">${v}</button>`).join('')}</div>
       <table><thead><tr><th>Institución</th><th>Categoría</th><th>Estado</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+  </div>
+  <div style="padding:0 24px 24px">
+    <div class="col"><h2>Reportes reales en base de datos <span class="hint" id="repCount" style="margin-left:auto"></span></h2>
+      <table><thead><tr><th>Tipo / Fecha</th><th>Descripción / Reportante</th><th>Estado</th><th>Coordenadas</th></tr></thead><tbody id="admReports"></tbody></table>
+    </div>
   </div>`;
   const setHint = () => ($('#catHint').textContent = `${CATS[role].who}: ${CATS[role].hint}`); setHint();
   document.querySelectorAll('.cat').forEach((b) => b.addEventListener('click', () => { role = b.dataset.role; document.querySelectorAll('.cat').forEach((x) => x.classList.toggle('on', x === b)); setHint(); }));
@@ -210,20 +236,43 @@ function showLogin() {
   $('#app').innerHTML = `<div class="login"><b style="font-size:16px">Acceso del administrador</b><span class="hint">Solo cuentas administradoras de la plataforma pueden crear y dar de baja instituciones.</span>
     <input type="email" id="em" placeholder="Correo"><input type="password" id="pw" placeholder="Contraseña"><button class="btn pri" id="go">Entrar</button><a class="btn" href="?demo=1" style="text-align:center;text-decoration:none">Ver en modo demo (sin cuenta)</a></div>`;
   $('#go').onclick = async () => {
-    if (!sb) return toast('Falta configurar Supabase en config.js');
-    const { data, error } = await sb.auth.signInWithPassword({ email: $('#em').value, password: $('#pw').value });
-    if (error) return toast(`${error.message}`);
-    session = data.session;
+    const email = $('#em').value.trim(), password = $('#pw').value;
+    let logged = false;
+    try {
+      const r = await fetch(CFG.API_URL + '/api/auth/login', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, password }),
+      });
+      if (r.ok) {
+        const d = await r.json();
+        localStorage.setItem('ecocruz_token', d.access_token);
+        session = { access_token: d.access_token };
+        logged = true;
+      }
+    } catch {}
+    if (!logged) {
+      if (!sb) return toast('Credenciales inválidas o backend sin conexión');
+      const { data, error } = await sb.auth.signInWithPassword({ email, password });
+      if (error) return toast(`${error.message}`);
+      session = data.session;
+    }
     try { me = await (await api('/reports/me')).json(); } catch { me = null; }
-    if (!me || me.role !== 'ADMIN') { await sb.auth.signOut(); session = null; return toast('Esta cuenta no es de administración'); }
+    if (!me || me.role !== 'ADMIN') { localStorage.removeItem('ecocruz_token'); await sb?.auth.signOut(); session = null; return toast('Esta cuenta no es de administración'); }
     showPanel();
   };
 }
-$('#btnOut').onclick = async () => { await sb?.auth.signOut(); session = null; me = null; showLogin(); };
+$('#btnOut').onclick = async () => { localStorage.removeItem('ecocruz_token'); await sb?.auth.signOut(); session = null; me = null; showLogin(); };
 $('#dlgBox').addEventListener('click', (e) => { if (e.target.id === 'dlgBox') closeDialog(); });
 
 (async () => {
   if (DEMO) { me = await (await api('/reports/me')).json(); document.title += ' (DEMO)'; return showPanel(); }
+  const localTok = localStorage.getItem('ecocruz_token');
+  if (localTok) {
+    session = { access_token: localTok };
+    try { me = await (await api('/reports/me')).json(); } catch { me = null; }
+    if (me?.role === 'ADMIN') return showPanel();
+    localStorage.removeItem('ecocruz_token'); session = null;
+  }
   if (sb) { const { data } = await sb.auth.getSession(); if (data.session) { session = data.session; try { me = await (await api('/reports/me')).json(); } catch {} if (me?.role === 'ADMIN') return showPanel(); } }
   showLogin();
 })();

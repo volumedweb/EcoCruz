@@ -8,80 +8,80 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
-  :root { --bg:#F4F1EA; --ink:#1F4F30; --mint:#5ACD5A; --sand:#E8E3D6; --muted:#6b7a70; --line:#E3DECF; }
+  :root { --bg:#F6F0E3; --card:#FCF8EE; --surface:#F8F3E6; --ink:#123B24; --forest:#0B2617; --mint:#22AE5C; --emerald:#178E48; --mint-soft:#D8F3E3; --sand:#EBE3D0; --muted:#586B5E; --line:#DFD4BC; }
   * { box-sizing:border-box; margin:0; padding:0; font-family:'Ubuntu','Segoe UI',system-ui,Arial,sans-serif; }
-  body { background:#1b1b1b; min-height:100vh; display:flex; justify-content:center; padding:16px; color:var(--ink); }
-  .app { background:var(--bg); width:100%; max-width:440px; height:calc(100vh - 32px); max-height:900px; border-radius:28px; overflow:hidden; display:flex; flex-direction:column; box-shadow:0 15px 45px rgba(0,0,0,.5); }
+  body { background:#18241d; min-height:100vh; display:flex; justify-content:center; padding:16px; color:var(--ink); }
+  .app { background:var(--bg); width:100%; max-width:440px; height:calc(100vh - 32px); max-height:900px; border-radius:28px; overflow:hidden; display:flex; flex-direction:column; box-shadow:0 16px 48px rgba(11,38,23,.38); }
   header { background:var(--bg); padding:12px 18px; display:flex; align-items:center; gap:10px; border-bottom:1px solid var(--line); }
   header .brand { flex:1; display:flex; align-items:center; }
   header .brand img { height:30px; width:auto; display:block; }
-  header button { background:var(--ink); color:#fff; border:0; border-radius:10px; padding:8px 12px; font-size:12px; cursor:pointer; }
+  header button { background:var(--ink); color:#FCF8EE; border:0; border-radius:10px; padding:8px 12px; font-size:12px; cursor:pointer; }
   .profile { text-align:center; padding:6px 18px; font-size:11px; color:var(--muted); letter-spacing:.2px; }
   .profile.inst { color:var(--ink); background:var(--sand); }
   main { flex:1; overflow-y:auto; padding:6px 18px 16px; display:flex; flex-direction:column; gap:10px; }
   .lbl { font-size:13px; color:var(--muted); letter-spacing:.4px; margin-top:6px; }
-  .box { background:#fff; border:1px solid var(--line); border-radius:18px; padding:14px 16px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:14px 16px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
   .box .t { font-size:16px; }
-  .chip { border:1px solid var(--mint); background:#DDF5DB; color:#1f6b2a; border-radius:10px; padding:5px 9px; font-size:12px; text-align:center; line-height:1.15; flex-shrink:0; }
-  .chip.off { border-color:#e0b4a8; background:#f8e3dc; color:#8a3b25; }
+  .chip { border:1px solid var(--mint); background:var(--mint-soft); color:#116434; border-radius:10px; padding:5px 9px; font-size:12px; text-align:center; line-height:1.15; flex-shrink:0; }
+  .chip.off { border-color:#e0b4a8; background:#f7dfd9; color:#8a3622; }
   .tiles { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
-  .tile { background:var(--sand); border:1.5px solid transparent; border-radius:18px; padding:18px 4px 14px; font-size:15px; color:var(--ink); cursor:pointer; text-align:center; }
+  .tile { background:var(--sand); border:1.5px solid transparent; border-radius:18px; padding:18px 4px 14px; font-size:15px; color:var(--ink); cursor:pointer; text-align:center; box-shadow:var(--shadow-sm); }
   .bi { font-size:26px; color:var(--ink); display:flex; flex-shrink:0; }
   .tile .ic { display:block; font-size:30px; line-height:1; margin-bottom:8px; }
-  .tile.on .ic { color:#2e9e3a; }
-  .tile.on { background:#fff; border-color:var(--mint); }
-  .dest { background:var(--ink); color:#fff; border-radius:18px; padding:14px 16px; display:flex; flex-direction:column; gap:3px; }
-  .dest small { font-size:12px; color:#b3c4b3; letter-spacing:.6px; text-transform:uppercase; }
-  .dest b { color:var(--mint); font-size:20px; font-weight:500; }
+  .tile.on .ic { color:var(--emerald); }
+  .tile.on { background:var(--card); border-color:var(--mint); }
+  .dest { background:var(--ink); color:#FCF8EE; border-radius:18px; padding:14px 16px; display:flex; flex-direction:column; gap:3px; box-shadow:var(--shadow-sm); }
+  .dest small { font-size:12px; color:#b8d4c2; letter-spacing:.6px; text-transform:uppercase; }
+  .dest b { color:#5ee092; font-size:20px; font-weight:500; }
   .dest span { font-size:14px; }
-  .evid { border:1.5px dashed #c9c3b2; border-radius:18px; padding:12px 14px; display:flex; align-items:center; gap:12px; }
+  .evid { border:1.5px dashed #c8bba0; border-radius:18px; padding:12px 14px; display:flex; align-items:center; gap:12px; }
   .evid .tx { flex:1; font-size:15px; } .evid .tx small { display:block; font-size:12px; color:var(--muted); margin-top:2px; }
   .evid img { width:54px; height:54px; border-radius:12px; object-fit:cover; }
   .evid button { background:var(--sand); border:0; border-radius:12px; padding:10px 14px; font-size:14px; color:var(--ink); cursor:pointer; line-height:1.2; }
-  input[type=text], input[type=email], input[type=password] { width:100%; padding:13px 14px; border:1px solid var(--line); border-radius:14px; font-size:14px; background:#fff; color:var(--ink); }
-  .send { border:0; background:var(--mint); color:var(--ink); padding:16px; border-radius:18px; font-size:18px; cursor:pointer; }
+  input[type=text], input[type=email], input[type=password] { width:100%; padding:13px 14px; border:1px solid var(--line); border-radius:14px; font-size:14px; background:var(--card); color:var(--ink); }
+  .send { border:0; background:var(--mint); color:#fff; padding:16px; border-radius:18px; font-size:18px; cursor:pointer; }
   .send:disabled { opacity:.6; cursor:wait; }
   .gps { font-size:12px; color:var(--muted); text-align:center; }
-  nav { display:flex; align-items:center; justify-content:space-around; background:var(--ink); padding:12px 14px; }
-  nav button { border:0; background:none; color:#fff; font-size:15px; padding:11px 20px; border-radius:16px; cursor:pointer; }
-  nav button.on { background:var(--mint); color:var(--ink); }
-  .card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:10px; display:flex; gap:10px; align-items:center; margin-bottom:8px; }
+  nav { display:flex; align-items:center; justify-content:space-around; background:var(--forest); padding:12px 14px; }
+  nav button { border:0; background:none; color:#FCF8EE; font-size:15px; padding:11px 20px; border-radius:16px; cursor:pointer; }
+  nav button.on { background:var(--mint); color:#fff; box-shadow:var(--shadow-btn); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:10px; display:flex; gap:10px; align-items:center; margin-bottom:8px; }
   .card img { width:54px; height:54px; border-radius:12px; object-fit:cover; background:var(--sand); }
   .card .info { flex:1; font-size:12px; color:var(--muted); } .card .info b { color:var(--ink); font-size:14px; font-weight:500; }
   .badge { font-size:10px; color:#fff; padding:3px 8px; border-radius:8px; text-transform:uppercase; white-space:nowrap; background:var(--ink); }
-  .st-PENDING { background:#c0392b; } .st-IN_PROGRESS { background:#d98a1f; } .st-RESOLVED { background:#2e9e6b; }
+  .st-PENDING { background:#c0392b; } .st-IN_PROGRESS { background:#d98a1f; } .st-RESOLVED { background:#18964F; }
   .admin-row { margin-top:6px; display:flex; gap:4px; flex-wrap:wrap; }
-  .admin-row button { font-size:10px; padding:3px 7px; border:1px solid var(--line); border-radius:8px; background:#fff; cursor:pointer; }
-  .panel { background:#fff; border:1px solid var(--line); border-radius:18px; padding:14px; display:flex; flex-direction:column; gap:8px; font-size:13px; }
-  .panel select { padding:9px; border-radius:10px; border:1px solid var(--line); }
-  #map { flex:1; min-height:380px; border-radius:18px; border:1px solid var(--line); }
+  .admin-row button { font-size:10px; padding:3px 7px; border:1px solid var(--line); border-radius:8px; background:var(--surface); cursor:pointer; }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:14px; display:flex; flex-direction:column; gap:8px; font-size:13px; }
+  .panel select { padding:9px; border-radius:10px; border:1px solid var(--line); background:var(--card); color:var(--ink); }
+  #map { flex:1; min-height:380px; border-radius:18px; border:1px solid var(--line); box-shadow:var(--shadow-sm); }
   .maphead { display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:15px; margin-top:4px; }
-  .maphead button { border:1px solid var(--line); background:#fff; border-radius:12px; padding:7px 12px; font-size:13px; cursor:pointer; color:var(--ink); }
+  .maphead button { border:1px solid var(--line); background:var(--card); border-radius:12px; padding:7px 12px; font-size:13px; cursor:pointer; color:var(--ink); box-shadow:var(--shadow-sm); }
   .dot { display:inline-block; width:11px; height:11px; border-radius:50%; margin-right:6px; }
-  .modal { position:fixed; inset:0; background:rgba(31,79,48,.55); display:flex; align-items:flex-end; justify-content:center; z-index:9000; }
-  .sheet { background:var(--bg); width:100%; max-width:440px; border-radius:28px 28px 0 0; padding:20px 18px 22px; display:flex; flex-direction:column; gap:10px; }
+  .modal { position:fixed; inset:0; background:rgba(11,38,23,.52); display:flex; align-items:flex-end; justify-content:center; z-index:9000; }
+  .sheet { background:var(--bg); width:100%; max-width:440px; border-radius:28px 28px 0 0; padding:20px 18px 22px; display:flex; flex-direction:column; gap:10px; box-shadow:var(--shadow-md); }
   .sheet h3 { font-size:18px; font-weight:500; } .sheet p { font-size:13px; color:var(--muted); margin-top:-4px; }
-  .opt { display:flex; align-items:center; gap:12px; padding:14px; border:1.5px solid var(--line); border-radius:16px; background:#fff; font-size:16px; cursor:pointer; text-align:left; color:var(--ink); }
+  .opt { display:flex; align-items:center; gap:12px; padding:14px; border:1.5px solid var(--line); border-radius:16px; background:var(--card); font-size:16px; cursor:pointer; text-align:left; color:var(--ink); box-shadow:var(--shadow-sm); }
   .opt i { width:14px; height:14px; border-radius:50%; flex-shrink:0; }
   .opt small { display:block; font-size:12px; color:var(--muted); }
   .opt:hover { border-color:var(--mint); }
   .cancel { border:0; background:none; color:var(--muted); font-size:14px; padding:6px; cursor:pointer; }
   .hidden { display:none !important; }
-  #toast { position:fixed; bottom:24px; left:50%; transform:translateX(-50%); background:var(--ink); color:#fff; padding:11px 18px; border-radius:14px; font-size:13px; z-index:9999; }
+  #toast { position:fixed; bottom:24px; left:50%; transform:translateX(-50%); background:var(--forest); color:#FCF8EE; padding:11px 18px; border-radius:14px; font-size:13px; z-index:9999; }
 
   /* ===== EcoCruz · refinamiento visual y adaptación PC / tablet / móvil ===== */
   .hero, .foot, .inst-link { display:none; }
   nav button { min-height:44px; }
   header button, .inst-link { min-height:40px; }
   .tile { min-height:92px; }
-  .tile:hover { transform:translateY(-2px); box-shadow:var(--shadow-sm); }
-  .tile.on { box-shadow:0 0 0 4px rgba(90,205,90,.18); }
+  .tile:hover { transform:translateY(-2px); box-shadow:var(--shadow-md); }
+  .tile.on { box-shadow:0 0 0 4px rgba(34,174,92,.2), var(--shadow-sm); }
   .box, .evid, .panel, .card { box-shadow:var(--shadow-sm); }
-  .evid { background:#fff; }
+  .evid { background:var(--card); }
   .evid:hover { border-color:var(--mint); }
   .evid img { width:64px; height:64px; border:2px solid var(--mint); }
-  .send { min-height:54px; font-weight:500; box-shadow:0 6px 16px rgba(90,205,90,.35); }
-  .send:hover:not(:disabled) { filter:brightness(.96); transform:translateY(-1px); }
+  .send { min-height:54px; font-weight:500; box-shadow:var(--shadow-btn); }
+  .send:hover:not(:disabled) { background:var(--emerald); transform:translateY(-1px); }
   .lbl { font-weight:500; text-transform:uppercase; font-size:11.5px; letter-spacing:.8px; }
   .retry { display:none; border:1px solid var(--line); background:var(--sand); color:var(--ink); border-radius:10px; padding:7px 12px; font-size:12px; cursor:pointer; }
   .chip.off + .retry { display:inline-flex; }
@@ -98,19 +98,19 @@
   @media (min-width:1024px) {
     body { display:block; padding:0; background:var(--bg); }
     .app { max-width:none; width:100%; height:auto; min-height:100vh; max-height:none; border-radius:0; box-shadow:none; overflow:visible; }
-    header { position:sticky; top:0; z-index:50; min-height:72px; padding:14px max(32px, calc((100vw - 1180px) / 2)); background:rgba(244,241,234,.93); backdrop-filter:blur(10px); }
+    header { position:sticky; top:0; z-index:50; min-height:72px; padding:14px max(32px, calc((100vw - 1180px) / 2)); background:rgba(246,240,227,.94); backdrop-filter:blur(10px); box-shadow:0 2px 14px rgba(18,59,36,.05); }
     header .brand img { height:36px; }
     header button { padding:10px 20px; font-size:14px; border-radius:12px; }
     .inst-link { display:inline-flex; align-items:center; font-size:14px; color:var(--ink); text-decoration:none; padding:0 14px; border-radius:12px; background:var(--sand); }
-    .inst-link:hover { background:#dcd6c6; }
-    nav { position:fixed; top:14px; left:50%; transform:translateX(-50%); z-index:60; background:var(--sand); border-radius:999px; padding:4px; display:flex; gap:2px; box-shadow:inset 0 0 0 1px var(--line); }
+    .inst-link:hover { background:#e0d6be; }
+    nav { position:fixed; top:14px; left:50%; transform:translateX(-50%); z-index:60; background:var(--sand); border-radius:999px; padding:4px; display:flex; gap:2px; box-shadow:inset 0 0 0 1px var(--line), var(--shadow-sm); }
     nav button { color:var(--ink); font-size:14.5px; padding:0 22px; min-height:42px; border-radius:999px; }
-    nav button:hover:not(.on) { background:rgba(31,79,48,.08); }
-    nav button.on { background:var(--ink); color:#fff; }
+    nav button:hover:not(.on) { background:rgba(18,59,36,.08); }
+    nav button.on { background:var(--ink); color:#FCF8EE; box-shadow:var(--shadow-sm); }
     .profile { padding:10px 32px 0; }
     .hero { display:none; }
-    body[data-tab="reportar"] .hero { display:grid; grid-template-columns:1.25fr 1fr; gap:36px; align-items:center; width:calc(100% - 64px); max-width:1180px; margin:22px auto 0; padding:38px 44px; border-radius:28px; color:#fff;
-      background:radial-gradient(120% 140% at 100% 0%, #2a6340 0%, var(--forest) 55%); box-shadow:var(--shadow-md); }
+    body[data-tab="reportar"] .hero { display:grid; grid-template-columns:1.25fr 1fr; gap:36px; align-items:center; width:calc(100% - 64px); max-width:1180px; margin:22px auto 0; padding:38px 44px; border-radius:28px; color:#FCF8EE;
+      background:radial-gradient(120% 140% at 100% 0%, #1d5735 0%, var(--forest) 58%); box-shadow:var(--shadow-md); }
     .hero h1 { font-size:38px; line-height:1.08; font-weight:700; letter-spacing:-1px; }
     .hero h1 em { font-style:normal; color:var(--mint); }
     .hero p { margin-top:14px; font-size:16px; line-height:1.5; color:#cfe0d2; max-width:46ch; }
@@ -125,7 +125,7 @@
     main { flex:none; overflow:visible; width:100%; max-width:1180px; margin:0 auto; padding:26px 32px 44px; gap:12px; }
     body[data-tab="reportar"] main { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); column-gap:36px; align-content:start; }
     body[data-tab="reportar"] main > * { grid-column:1; }
-    body[data-tab="reportar"] main > .dest { grid-column:2; grid-row:1 / span 9; position:sticky; top:100px; align-self:start; padding:30px; gap:6px; border-radius:24px; background:radial-gradient(120% 120% at 0% 0%, #2a6340, var(--forest) 60%); box-shadow:var(--shadow-md); }
+    body[data-tab="reportar"] main > .dest { grid-column:2; grid-row:1 / span 9; position:sticky; top:100px; align-self:start; padding:30px; gap:6px; border-radius:24px; background:radial-gradient(120% 120% at 0% 0%, #1d5735, var(--forest) 60%); box-shadow:var(--shadow-md); }
     .dest b { font-size:26px; letter-spacing:-.4px; }
     .dest::after { content:"Se envía con tu ubicación GPS.\A La foto viaja como evidencia.\A Recibes confirmación al instante."; white-space:pre-line; margin-top:16px; padding-top:16px; border-top:1px solid rgba(255,255,255,.16); font-size:13.5px; line-height:1.7; color:#cfe0d2; }
     #map { min-height:max(420px, calc(100vh - 230px)); }
@@ -236,8 +236,9 @@ async function loadMe() {
 
 async function api(path, opts = {}) {
   if (DEMO) return demoApi(path, opts);
-  const headers = { 'Content-Type': 'application/json' };
-  if (session) headers.Authorization = `Bearer ${session.access_token}`;
+  const headers = { 'Content-Type': 'application/json', ...(opts.headers || {}) };
+  const token = session?.access_token || localStorage.getItem('ecocruz_token') || '';
+  if (token && !opts.skipAuth) headers.Authorization = `Bearer ${token}`;
   const res = await fetch(CFG.API_URL + path, { ...opts, headers });
   if (!res.ok) throw new Error((await res.json().catch(() => ({}))).message || `Error ${res.status}`);
   return res;
@@ -329,23 +330,31 @@ function refreshGps() {
 }
 function renderReportar(main) {
   const S = SECTIONS[cat];
+  const d = draft[cat] ||= {};
   main.innerHTML = `
     <div class="lbl">Ubicación GPS actual</div>
     <div class="box"><span class="bi"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s6.5-5.6 6.5-11a6.5 6.5 0 0 0-13 0c0 5.4 6.5 11 6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></span><span class="t" id="gpsTxt" style="flex:1">Buscando ubicación…</span><span class="chip off" id="gpsChip">Sin GPS</span><button type="button" class="retry" id="gpsRetry">Reintentar</button></div>
     <div class="lbl">Categoría del incidente</div>
     <div class="tiles">${Object.entries(SECTIONS).map(([k, v]) => `<button class="tile ${k === cat ? 'on' : ''}" data-cat="${k}"><span class="ic">${v.icon}</span>${v.label}</button>`).join('')}</div>
     <div class="dest"><small>Destino automático</small><b>${esc(S.dest)}</b><span>${esc(S.dest)} · ${esc(S.how)}</span></div>
-    <input type="text" id="desc" placeholder="Descripción (opcional)" maxlength="500">
+    <input type="text" id="desc" placeholder="Descripción (opcional)" maxlength="500" value="${esc(d.description || '')}">
     <div class="evid"><span class="bi"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7H8l1.2-2h5.6L16 7h2.5A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5z"/><circle cx="12" cy="13" r="3.2"/></svg></span><div class="tx">Adjuntar evidencia fotográfica<small>Incluye GPS y hora</small></div><span id="thumb"></span>
-      <button id="pick">+<br>Foto</button></div>
+      <button type="button" id="pick">${d.photo ? 'Repetir<br>foto' : '+<br>Foto'}</button></div>
     <button class="send" id="send">Enviar reporte ahora</button>`;
   main.querySelectorAll('.tile').forEach((t) => t.addEventListener('click', () => { cat = t.dataset.cat; renderReportar(main); }));
-  const d = draft[cat] ||= {};
   if (d.photo) $('#thumb').innerHTML = `<img src="${d.photo}" alt="foto">`;
+  $('#desc').addEventListener('input', (e) => { d.description = e.target.value; });
   $('#pick').addEventListener('click', openCamera);
   $('#send').addEventListener('click', () => send(cat));
   $('#gpsRetry')?.addEventListener('click', () => { const t = $('#gpsTxt'); if (t) t.textContent = 'Buscando ubicación…'; refreshGps(); });
   gpsChip(); refreshGps();
+}
+function encodeCanvasBelowLimit(canvas, maxBytes = 900000) {
+  for (const q of [0.72, 0.56, 0.42]) {
+    const out = canvas.toDataURL('image/jpeg', q);
+    if (out.length <= maxBytes) return out;
+  }
+  return canvas.toDataURL('image/jpeg', 0.35);
 }
 let camStream = null;
 async function openCamera() {
@@ -357,10 +366,15 @@ async function openCamera() {
 function stopCamera() { camStream?.getTracks().forEach((t) => t.stop()); camStream = null; $('#camModal')?.classList.add('hidden'); }
 function capturePhoto() {
   const v = $('#camVideo'); if (!v.videoWidth) return toast('La cámara aún no está lista');
-  const sc = Math.min(1, 1280 / Math.max(v.videoWidth, v.videoHeight)), c = document.createElement('canvas');
-  c.width = v.videoWidth * sc; c.height = v.videoHeight * sc; c.getContext('2d').drawImage(v, 0, 0, c.width, c.height);
-  draft[cat].photo = c.toDataURL('image/jpeg', 0.7); stopCamera();
-  $('#thumb').innerHTML = `<img src="${draft[cat].photo}" alt="foto">`; $('#pick').innerHTML = 'Repetir<br>foto';
+  const sc = Math.min(1, 960 / Math.max(v.videoWidth, v.videoHeight)), c = document.createElement('canvas');
+  c.width = Math.max(1, Math.round(v.videoWidth * sc));
+  c.height = Math.max(1, Math.round(v.videoHeight * sc));
+  c.getContext('2d').drawImage(v, 0, 0, c.width, c.height);
+  const d = draft[cat] ||= {};
+  d.photo = encodeCanvasBelowLimit(c);
+  stopCamera();
+  $('#thumb').innerHTML = `<img src="${d.photo}" alt="foto">`;
+  $('#pick').innerHTML = 'Repetir<br>foto';
 }
 
 function getPosition() {
@@ -371,19 +385,40 @@ function getPosition() {
 
 async function send(key) {
   const d = draft[key], btn = $('#send');
-  if (!d.photo) return toast('Primero adjunta una foto');
+  if (!d?.photo) return toast('Primero adjunta una foto');
+  if (btn.disabled) return;
+  const manualDesc = ($('#desc')?.value || '').trim();
+  d.description = manualDesc;
   btn.disabled = true; const label = btn.textContent;
+  btn.textContent = 'Enviando...';
   try {
-    btn.textContent = 'Obteniendo ubicación…';
-    const pos = await getPosition().catch((e) => { if (!DEMO) throw e; const [la, ln] = CFG.MAP_CENTER; return { latitude: la + (Math.random() - .5) * .04, longitude: ln + (Math.random() - .5) * .04 }; }); gps = { latitude: pos.latitude, longitude: pos.longitude }; gpsChip();
-    btn.textContent = 'Enviando…';
-    await api(`/reports/${key}`, { method: 'POST', body: JSON.stringify({
-      image: d.photo, description: $('#desc').value || undefined, latitude: pos.latitude, longitude: pos.longitude }) });
+    let pos = gps;
+    if (!pos || !Number.isFinite(Number(pos.latitude)) || !Number.isFinite(Number(pos.longitude))) {
+      pos = await getPosition().catch(() => {
+        const [la, ln] = CFG.MAP_CENTER;
+        return { latitude: la, longitude: ln };
+      });
+    }
+    const lat = Number(pos.latitude), lng = Number(pos.longitude);
+    gps = { latitude: lat, longitude: lng }; gpsChip();
+    const payload = {
+      image: d.photo,
+      latitude: lat,
+      longitude: lng,
+      ...(manualDesc ? { description: manualDesc } : {}),
+    };
+    try {
+      await api(`/reports/${key}`, { method: 'POST', body: JSON.stringify(payload) });
+    } catch (err) {
+      if (!/401|unauthor|token/i.test(err.message || '')) throw err;
+      await api(`/reports/${key}`, { method: 'POST', skipAuth: true, body: JSON.stringify(payload) });
+    }
     draft[key] = {};
-    toast(`Reporte de ${SECTIONS[key].label.toLowerCase()} enviado a ${SECTIONS[key].dest}` + (citizen ? '. Guardado en Mis reportes' : '. Inicia sesión para guardarlo en tu historial'));
+    toast(`Reporte de ${SECTIONS[key].label.toLowerCase()} enviado a ${SECTIONS[key].dest}` + (citizen ? '. Guardado en Mis reportes' : ''));
     renderReportar($('#main'));
   } catch (e) {
-    toast(e.message || 'No se pudo enviar'); btn.disabled = false; btn.textContent = label;
+    toast(e.message || 'No se pudo enviar');
+    btn.disabled = false; btn.textContent = label;
   }
 }
 
@@ -451,6 +486,7 @@ function cardHtml(key, r) {
 async function renderMap(main) {
   main.innerHTML = `
     <div class="maphead"><span id="mapTitle"></span><button id="mapChange">Cambiar sección</button></div>
+    <div id="mapStatus" class="gps hidden" style="text-align:left;background:#f8e3dc;color:#8a3b25;border:1px solid #e0b4a8;border-radius:12px;padding:10px 12px"></div>
     <div id="map"></div>
     <div class="panel ${isInstitution() ? '' : 'hidden'}" id="exportPanel">
       <b>Documento de reportes de: ${me ? esc(me.sections.map((k) => SECTIONS[k].label).join(', ')) : ''} (generado con Gemini)</b>
@@ -460,19 +496,45 @@ async function renderMap(main) {
   const NAMES = { basura: ['#16a34a', 'Mapa de basura'], incendio: ['#dc2626', 'Mapa de incendios'], desague: ['#0ea5e9', 'Mapa de desagües'], todas: ['#1F4F30', 'Todas las secciones'] };
   $('#mapTitle').innerHTML = `<i class="dot" style="background:${NAMES[mapSection][0]}"></i>${NAMES[mapSection][1]}`;
   $('#mapChange').addEventListener('click', openMapModal);
+  if (map) { try { map.remove(); } catch {} map = null; }
   map = L.map('map').setView(CFG.MAP_CENTER, CFG.MAP_ZOOM);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '&copy; OpenStreetMap' }).addTo(map);
+  setTimeout(() => map?.invalidateSize(), 120);
   const COLORS = { verde:'#16a34a', rojo:'#dc2626', celeste:'#0ea5e9' };
+  const TYPE_COLOR = { basura:'verde', incendio:'rojo', desague:'celeste' };
+  const endpoint = mapSection === 'todas' ? '/reports/map' : `/reports/${mapSection}`;
   try {
-    const rows = await (await api('/reports/map')).json();
-    for (const r of rows.filter((x) => (mapSection === 'todas' || x.type === mapSection) && Number.isFinite(x.latitude) && Number.isFinite(x.longitude) && (x.latitude || x.longitude))) {
-      const m = L.circleMarker([r.latitude, r.longitude], { radius: 9, color: '#fff', weight: 2, fillColor: COLORS[r.color], fillOpacity: 0.95 }).addTo(map);
-      const detail = r.type === 'basura' ? '' : (STATUS_LABEL[r.status] || '');
+    const raw = await (await api(endpoint)).json();
+    const list = Array.isArray(raw) ? raw : (Array.isArray(raw?.data) ? raw.data : []);
+    const bounds = [];
+    for (const r of list) {
+      const sec = String(r.type || (mapSection === 'todas' ? 'basura' : mapSection)).toLowerCase();
+      if (mapSection !== 'todas' && sec !== mapSection) continue;
+      const lat = Number(r.latitude ?? r.lat);
+      const lng = Number(r.longitude ?? r.lng);
+      if (!Number.isFinite(lat) || !Number.isFinite(lng) || (!lat && !lng)) continue;
+      const col = r.color || TYPE_COLOR[sec] || 'rojo';
+      const m = L.circleMarker([lat, lng], { radius: 9, color: '#fff', weight: 2, fillColor: COLORS[col] || '#dc2626', fillOpacity: 0.95 }).addTo(map);
+      const detail = sec === 'basura' ? '' : (STATUS_LABEL[r.status] || '');
       const pop = document.createElement('div');
-      pop.innerHTML = `<b>${esc(SECTIONS[r.type].label)}</b><br>${esc(detail)}<br>${esc(r.description || '')}<br>${r.imageUrl ? `<img src="${safeUrl(r.imageUrl)}" style="width:140px;border-radius:8px;margin-top:4px">` : ''}`;
+      pop.innerHTML = `<b>${esc(SECTIONS[sec]?.label || sec)}</b><br>${esc(detail)}<br>${esc(r.description || '')}<br>${r.imageUrl ? `<img src="${safeUrl(r.imageUrl)}" style="width:140px;border-radius:8px;margin-top:4px">` : ''}`;
       m.bindPopup(pop);
+      bounds.push([lat, lng]);
     }
-  } catch { toast('No se pudo cargar el mapa'); }
+    if (bounds.length) {
+      map.fitBounds(bounds, { padding: [28, 28], maxZoom: 15 });
+    } else {
+      const st = $('#mapStatus');
+      st.style.background = '#fff'; st.style.color = 'var(--muted)'; st.style.borderColor = 'var(--line)';
+      st.textContent = 'No hay reportes con coordenadas válidas en esta sección todavía.';
+      st.classList.remove('hidden');
+    }
+  } catch (err) {
+    const st = $('#mapStatus');
+    st.textContent = `No se pudieron cargar los reportes del mapa (${err?.message || 'error de red con el backend'}). Verifica que el backend/túnel esté activo.`;
+    st.classList.remove('hidden');
+    toast('No se pudo cargar el mapa');
+  }
   $('#exportPanel')?.querySelectorAll('[data-fmt]').forEach((b) => b.addEventListener('click', () => exportDoc(b.dataset.fmt)));
 }
 async function exportDoc(fmt) {
@@ -495,7 +557,7 @@ function renderLogin(main) {
   $('#google').addEventListener('click', async () => {
     if (DEMO) { setCitizen({ email: 'ciudadano@demo.bo', user_metadata: { full_name: 'Ciudadano demo' } }); refreshProfile(); tab = 'reportar'; syncNav(); toast('Sesión iniciada (demo)'); return render(); }
     if (!sb) return toast('Falta configurar Supabase en config.js');
-    const { error } = await sb.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + location.pathname } });
+    const { error } = await sb.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: window.location.origin + window.location.pathname } });
     if (error) toast(error.message);
   });
 }

@@ -71,6 +71,10 @@
   .login { margin:80px auto; background:#fff; border:1px solid var(--marfil2); border-radius:14px; padding:24px; width:360px; display:flex; flex-direction:column; gap:10px; }
   .login input { padding:11px; border:1px solid #cbd5e1; border-radius:10px; font-size:14px; }
   .empty { padding:24px; text-align:center; font-size:13px; opacity:.7; }
+  .modal-bg { position:fixed; inset:0; background:rgba(31,79,48,.55); display:flex; align-items:center; justify-content:center; z-index:9998; padding:16px; }
+  .modal-card { background:#fff; border:1px solid var(--marfil2); border-radius:20px; max-width:460px; width:100%; padding:18px; display:flex; flex-direction:column; gap:10px; }
+  .modal-card video, .modal-card img { width:100%; max-height:220px; object-fit:cover; border-radius:12px; background:#102A1E; }
+  .modal-card input[type=text] { padding:10px 12px; border:1px solid #cbd5e1; border-radius:10px; font-size:14px; width:100%; }
   .hidden { display:none !important; }
   #toast { position:fixed; bottom:24px; left:50%; transform:translateX(-50%); background:var(--verde-osc); color:#fff; padding:10px 16px; border-radius:12px; font-size:13px; z-index:9999; }
   @media (max-width:1100px) { .grid { grid-template-columns:1fr; } .listcol { height:560px; } .mapcol { width:100%; height:auto; aspect-ratio:1/1; } .stats { padding:14px 24px 0; } }
@@ -84,6 +88,7 @@
   <h1>Panel de incendios</h1>
   <span class="sp"></span>
   <span class="who" id="who"></span>
+  <button class="btn pri hidden" id="btnScan">📸 Escanear foto</button>
   <button class="btn dark" id="btnSound"><span data-ic="mute"></span> Activar sonido</button>
   <button class="btn dark hidden" id="btnSim">Simular nuevo incendio</button>
   <button class="btn dark hidden" id="btnOut">Salir</button>
@@ -91,6 +96,26 @@
 <div id="soundWarn"><span data-ic="mute"></span> El navegador bloquea el sonido hasta que hagas clic en la página. Haz clic en cualquier parte para activarlo y deja este panel abierto.</div>
 <div id="alarm"><span style="font-size:24px;display:flex" data-ic="alert"></span><span id="alarmTxt">ALERTA: nuevo incendio reportado</span><span class="sp" style="flex:1"></span><button class="btn" id="btnMute">Silenciar alarma</button></div>
 <div id="app"></div>
+<div class="modal-bg hidden" id="scanModal">
+  <div class="modal-card">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <b>📸 Escaneo de foto con IA (Eco-Incendios)</b>
+      <button type="button" class="btn" id="btnCloseScan" style="padding:5px 10px">✕</button>
+    </div>
+    <video id="scanVideo" autoplay playsinline muted class="hidden"></video>
+    <img id="scanPreview" class="hidden" alt="Vista previa">
+    <div style="display:flex;gap:8px">
+      <button type="button" class="btn dark" id="btnScanCam" style="flex:1">🎥 Cámara</button>
+      <button type="button" class="btn" id="btnScanSnap" style="flex:1">📸 Capturar</button>
+      <label class="btn" style="flex:1;text-align:center">📁 Subir<input type="file" id="scanFile" accept="image/*" class="hidden"></label>
+    </div>
+    <input type="text" id="scanDesc" placeholder="Descripción del incidente (siempre editable)" maxlength="500">
+    <div id="scanAiMsg" style="font-size:12px;color:#475569;background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:8px 10px">Toma o sube una foto; se enviará a la IA y podrás editar la descripción libremente.</div>
+    <div style="display:flex;gap:8px">
+      <button type="button" class="btn pri" id="btnScanSend" style="flex:1">Enviar / Registrar</button>
+    </div>
+  </div>
+</div>
 <div id="toast" class="hidden"></div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -132,8 +157,9 @@ async function api(path, opts = {}) {
     if (path.startsWith('/reports/incendio')) return { json: async () => [...DB].sort((a, b) => new Date(b.created_at) - new Date(a.created_at)) };
     throw new Error('Exportar no está disponible en el modo demo');
   }
-  const headers = { 'Content-Type': 'application/json' };
-  if (session) headers.Authorization = `Bearer ${session.access_token}`;
+  const headers = { 'Content-Type': 'application/json', ...(opts.headers || {}) };
+  const token = localStorage.getItem('ecocruz_token') || session?.access_token;
+  if (token) headers.Authorization = `Bearer ${token}`;
   const res = await fetch(CFG.API_URL + path, { ...opts, headers });
   if (!res.ok) throw new Error((await res.json().catch(() => ({}))).message || `Error ${res.status}`);
   return res;
@@ -220,33 +246,86 @@ function drawMarkers() {
 }
 
 /* ---------- Hidrantes (backend-v2: GET /api/hydrants) ---------- */
-const HY_ST = { operational: ['Operativo', '#0284c7'], low_pressure: ['Baja presión', '#b45309'], damaged: ['Dañado', '#b45309'], obstructed: ['Obstruido', '#b45309'], out_of_service: ['Fuera de servicio', '#b45309'], unverified: ['Sin verificar', '#64748b'] };
+const HY_ST = { operational: ['Operativo', '#0284c7'], low_pressure: ['Baja presión', '#b45309'], damaged: ['Dañado', '#dc2626'], obstructed: ['Obstruido', '#d97706'], out_of_service: ['Fuera de servicio', '#991b1b'], unverified: ['Sin verificar', '#64748b'] };
 const HY_TYPE = { columna: 'Columna (en la calle)', subterraneo: 'Subterráneo' };
-let hydrants = [], hyLayer = null, hyLine = null, hyFilter = 'ALL';
-const hyOk = (h) => h.operationalStatus === 'operational';
+let hydrants = [], hyLayer = null, hyLine = null, hyFilter = 'ALL', hyRenderer = null;
+const hyType = (h) => (String(h?.hydrantType || h?.hydrant_type || 'columna').toLowerCase() === 'subterraneo' ? 'subterraneo' : 'columna');
+const hyStatus = (h) => h?.operationalStatus || h?.operational_status || 'unverified';
+const hyOk = (h) => hyStatus(h) === 'operational';
 function dist(a, b, c, d) { const R = 6371000, r = Math.PI / 180, x = (c - a) * r, y = (d - b) * r, q = Math.sin(x / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin(y / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(q)); }
 async function loadHydrants() {
   try {
     const d = await (await api('/api/hydrants')).json();
-    hydrants = (Array.isArray(d) ? d : []).filter((h) => Number.isFinite(h.latitude) && Number.isFinite(h.longitude) && (h.latitude || h.longitude));
+    hydrants = (Array.isArray(d) ? d : []).map((h) => ({
+      ...h,
+      latitude: Number(h.latitude ?? h.lat),
+      longitude: Number(h.longitude ?? h.lng),
+      hydrantType: hyType(h),
+      operationalStatus: hyStatus(h),
+    })).filter((h) => Number.isFinite(h.latitude) && Number.isFinite(h.longitude) && (h.latitude || h.longitude));
   } catch { hydrants = []; toast('No se pudieron cargar los hidrantes'); }
-  drawHydrants(); hydSummary();
+  updateHyFilterLabels();
+  drawHydrants();
+  hydSummary();
+  if (selected) {
+    const selRow = rows.find((x) => x.id === selected);
+    if (selRow) showNearest(selRow);
+  }
 }
-function hyIcon(h) {
-  const c = (HY_ST[h.operationalStatus] || HY_ST.unverified)[1], sub = h.hydrantType === 'subterraneo';
-  return L.divIcon({ className: '', iconSize: [24, 24], iconAnchor: [12, 12], popupAnchor: [0, -12],
-    html: `<div class="hy-pin ${sub ? 'sub' : 'col'}" style="background:${c};--c:${c}"><svg viewBox="0 0 24 24"><path d="M12 3.5s6 6.2 6 10.5a6 6 0 0 1-12 0c0-4.3 6-10.5 6-10.5z"/></svg></div>` });
+function updateHyFilterLabels() {
+  const total = hydrants.length;
+  const sub = hydrants.filter((h) => h.hydrantType === 'subterraneo').length;
+  const col = total - sub;
+  const labels = { ALL: `Todos (${total})`, columna: `Columna (${col})`, subterraneo: `Subterráneos (${sub})`, OFF: 'Ocultar' };
+  document.querySelectorAll('[data-hy]').forEach((b) => {
+    if (labels[b.dataset.hy]) b.textContent = labels[b.dataset.hy];
+  });
+}
+function hydrantPopupHtml(h) {
+  const isSub = h.hydrantType === 'subterraneo';
+  const [stTxt] = HY_ST[h.operationalStatus] || HY_ST.unverified;
+  const utility = String(h.waterUtility || 'SAGUAPAC').replace(/_/g, ' ');
+  const flowTxt = h.flowRateLpm ? `${esc(h.flowRateLpm)} L/min` : `Red ${esc(utility)}`;
+  const srcTxt = h.source ? ` · Fuente: ${esc(String(h.source).replace(/_/g, ' '))}` : '';
+  const selInc = selected ? rows.find((x) => x.id === selected) : null;
+  const distTxt = selInc && Number.isFinite(Number(selInc.latitude)) && Number.isFinite(Number(selInc.longitude))
+    ? `<br><b>Distancia al incendio seleccionado:</b> ${Math.round(dist(selInc.latitude, selInc.longitude, h.latitude, h.longitude))} m`
+    : '';
+  return `<b>Hidrante ${esc(h.code)}</b><br>`
+    + `<b>Tipo:</b> ${esc(HY_TYPE[h.hydrantType] || h.hydrantType)}<br>`
+    + `<b>Estado:</b> ${esc(stTxt)}<br>`
+    + `<b>Presión / Caudal:</b> ${flowTxt}<br>`
+    + `<b>Dirección:</b> ${esc(h.addressRef || h.zoneName || 'Santa Cruz de la Sierra')}<br>`
+    + `<small>Fuente: ${esc(utility)}${srcTxt}</small>`
+    + distTxt
+    + (isSub ? '<br><small><b>Subterráneo:</b> verificar que la tapa esté despejada.</small>' : '');
 }
 function drawHydrants() {
   if (!map) return;
   hyLayer?.remove(); hyLayer = null;
   if (hyFilter === 'OFF') return;
+  hyRenderer = hyRenderer || L.canvas({ padding: 0.5 });
   hyLayer = L.layerGroup();
-  hydrants.filter((h) => hyFilter === 'ALL' || h.hydrantType === hyFilter).forEach((h) => {
-    const [stTxt] = HY_ST[h.operationalStatus] || HY_ST.unverified;
-    L.marker([h.latitude, h.longitude], { icon: hyIcon(h), zIndexOffset: -100 }).bindPopup(
-      `<b>Hidrante ${esc(h.code)}</b><br>${esc(HY_TYPE[h.hydrantType] || h.hydrantType)}<br>${esc(stTxt)}${h.flowRateLpm ? ` · ${esc(h.flowRateLpm)} L/min` : ''}<br>${esc(h.addressRef || '')}${h.waterUtility ? `<br><small>${esc(String(h.waterUtility).replace(/_/g, ' '))}</small>` : ''}` +
-      (h.hydrantType === 'subterraneo' ? '<br><small>Subterráneo: verificar que la tapa esté despejada.</small>' : '')).addTo(hyLayer);
+  const visible = hydrants.filter((h) => hyFilter === 'ALL' || h.hydrantType === hyFilter);
+  // Pintar primero columna y encima subterráneos para que no queden tapados en Canvas
+  const ordered = [
+    ...visible.filter((h) => h.hydrantType !== 'subterraneo'),
+    ...visible.filter((h) => h.hydrantType === 'subterraneo'),
+  ];
+  ordered.forEach((h) => {
+    const isSub = h.hydrantType === 'subterraneo';
+    const [, stColor] = HY_ST[h.operationalStatus] || HY_ST.unverified;
+    const fill = isSub && h.operationalStatus === 'operational' ? '#0ea5e9' : stColor;
+    L.circleMarker([h.latitude, h.longitude], {
+      renderer: hyRenderer,
+      radius: isSub ? 7 : 5,
+      color: isSub ? '#123822' : '#FDF9F0',
+      weight: isSub ? 2.5 : 1.5,
+      fillColor: fill,
+      fillOpacity: isSub ? 0.96 : 0.88,
+    })
+      .bindPopup(() => hydrantPopupHtml(h))
+      .addTo(hyLayer);
   });
   hyLayer.addTo(map);
 }
@@ -262,14 +341,14 @@ function showNearest(r) {
   const best = list.find((x) => hyOk(x.h)), worse = list.find((x) => !hyOk(x.h) && (!best || x.d < best.d));
   const fmt = (x) => `${x.h.code} (${x.h.hydrantType === 'subterraneo' ? 'subterráneo' : 'columna'}, ${Math.round(x.d)} m)`;
   el.className = worse ? 'warn' : '';
-  el.textContent = (best ? `Hidrante operativo más cercano: ${fmt(best)}.` : 'No hay hidrantes operativos registrados.') + (worse ? ` Atención: ${fmt(worse)} está más cerca pero no está operativo (${HY_ST[worse.h.operationalStatus][0].toLowerCase()}).` : '') + (best && best.h.hydrantType === 'subterraneo' ? ' Es subterráneo: verifica que la tapa esté despejada.' : '');
+  el.textContent = (best ? `Hidrante operativo más cercano: ${fmt(best)}.` : 'No hay hidrantes operativos registrados.') + (worse ? ` Atención: ${fmt(worse)} está más cerca pero no está operativo (${(HY_ST[worse.h.operationalStatus] || HY_ST.unverified)[0].toLowerCase()}).` : '') + (best && best.h.hydrantType === 'subterraneo' ? ' Es subterráneo: verifica que la tapa esté despejada.' : '');
   if (best && map) hyLine = L.polyline([[r.latitude, r.longitude], [best.h.latitude, best.h.longitude]], { color: '#0284c7', weight: 3, dashArray: '6 6' }).addTo(map);
 }
 
 /* ---------- Pantallas ---------- */
 function showPanel() {
   $('#who').textContent = `${me.email} · Bomberos`;
-  $('#btnOut').classList.remove('hidden'); $('#btnSim').classList.toggle('hidden', !DEMO);
+  $('#btnOut').classList.remove('hidden'); $('#btnScan').classList.remove('hidden'); $('#btnSim').classList.toggle('hidden', !DEMO);
   $('#app').innerHTML = `
     <div class="stats"><div class="stat p"><b id="stP">0</b><span>Pendientes</span></div><div class="stat a"><b id="stA">0</b><span>En atención</span></div><div class="stat r"><b id="stR">0</b><span>Resueltos</span></div></div>
     <div class="grid">
@@ -286,7 +365,7 @@ function showPanel() {
     </div>`;
   document.querySelectorAll('[data-f]').forEach((b) => b.addEventListener('click', () => { filter = b.dataset.f; document.querySelectorAll('[data-f]').forEach((x) => x.classList.toggle('pri', x === b)); paint(); }));
   document.querySelectorAll('[data-fmt]').forEach((b) => b.addEventListener('click', () => exportDoc(b.dataset.fmt)));
-  map = L.map('map').setView(CFG.MAP_CENTER, CFG.MAP_ZOOM);
+  map = L.map('map', { preferCanvas: true }).setView(CFG.MAP_CENTER, CFG.MAP_ZOOM);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '&copy; OpenStreetMap' }).addTo(map);
   document.querySelectorAll('[data-hy]').forEach((b) => b.addEventListener('click', () => { hyFilter = b.dataset.hy; document.querySelectorAll('[data-hy]').forEach((x) => x.classList.toggle('pri', x === b)); drawHydrants(); }));
   loadHydrants();
@@ -303,20 +382,133 @@ async function exportDoc(fmt) {
   } catch (e) { toast(`${e.message}`); }
 }
 function showLogin() {
-  $('#btnOut').classList.add('hidden'); $('#btnSim').classList.add('hidden'); $('#who').textContent = '';
+  $('#btnOut').classList.add('hidden'); $('#btnScan').classList.add('hidden'); $('#btnSim').classList.add('hidden'); $('#who').textContent = '';
   $('#app').innerHTML = `<div class="login"><b style="font-size:16px">Acceso de bomberos</b><span style="font-size:12px;opacity:.7">Solo para cuentas de bomberos. Cada institución gestiona su sección.</span>
     <input type="email" id="em" placeholder="Correo"><input type="password" id="pw" placeholder="Contraseña"><button class="btn pri" id="go">Entrar</button><a class="btn" href="?demo=1" style="text-align:center;text-decoration:none">Ver en modo demo (sin cuenta)</a></div>`;
   $('#go').onclick = async () => {
-    if (!sb) return toast('Falta configurar Supabase en config.js');
-    const { data, error } = await sb.auth.signInWithPassword({ email: $('#em').value, password: $('#pw').value });
-    if (error) return toast(`${error.message}`);
-    session = data.session;
+    const email = $('#em').value.trim(), password = $('#pw').value;
+    let logged = false;
+    try {
+      const r = await fetch(CFG.API_URL + '/api/auth/login', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, password }),
+      });
+      if (r.ok) {
+        const d = await r.json();
+        localStorage.setItem('ecocruz_token', d.access_token);
+        session = { access_token: d.access_token };
+        logged = true;
+      }
+    } catch {}
+    if (!logged) {
+      if (!sb) return toast('Credenciales inválidas o backend sin conexión');
+      const { data, error } = await sb.auth.signInWithPassword({ email, password });
+      if (error) return toast(`${error.message}`);
+      session = data.session;
+    }
     try { me = await (await api('/reports/me')).json(); } catch { me = null; }
-    if (!me || !me.sections.includes('incendio')) { await sb.auth.signOut(); session = null; return toast('Esta cuenta no gestiona incendios'); }
+    if (!me || !me.sections.includes('incendio')) { localStorage.removeItem('ecocruz_token'); await sb?.auth.signOut(); session = null; return toast('Esta cuenta no gestiona incendios'); }
     showPanel();
   };
 }
-$('#btnOut').onclick = async () => { clearInterval(timer); stopSiren(); $('#alarm').classList.remove('show'); await sb?.auth.signOut(); session = null; me = null; showLogin(); };
+$('#btnOut').onclick = async () => { clearInterval(timer); stopSiren(); $('#alarm').classList.remove('show'); localStorage.removeItem('ecocruz_token'); await sb?.auth.signOut(); session = null; me = null; showLogin(); };
+let scanStream = null, scanPhoto = '', scanRegistered = false, scanAutoDesc = '';
+function stopScanCam() { scanStream?.getTracks().forEach((t) => t.stop()); scanStream = null; $('#scanVideo').classList.add('hidden'); }
+function setScanPhoto(dataUrl) {
+  scanPhoto = dataUrl;
+  scanRegistered = false;
+  scanAutoDesc = '';
+  $('#scanPreview').src = dataUrl;
+  $('#scanPreview').classList.remove('hidden');
+  stopScanCam();
+  analyzeScanPhoto();
+}
+async function analyzeScanPhoto() {
+  if (!scanPhoto) return;
+  const msg = $('#scanAiMsg');
+  if (DEMO) {
+    msg.textContent = 'Modo demo: puedes editar la descripción y registrar el reporte.';
+    return;
+  }
+  msg.textContent = '⏳ Analizando foto con IA… (puedes editar la descripción mientras tanto)';
+  try {
+    const res = await (await api('/api/vision/analyze', {
+      method: 'POST',
+      body: JSON.stringify({
+        organization_id: CFG.DEMO_ORG_CODE || 'ORG-AGRO-01',
+        zone_id: CFG.DEMO_ZONE_CODE || 'Z-AGRO-01',
+        module: 'eco_incendios',
+        description: $('#scanDesc').value.trim() || undefined,
+        latitude: CFG.MAP_CENTER[0],
+        longitude: CFG.MAP_CENTER[1],
+        source: 'panel_incendios',
+        image_base64: scanPhoto,
+      }),
+    })).json();
+    const ai = res.ai_analysis || {};
+    scanRegistered = true;
+    if (!ai.is_valid_report || ai.provider === 'mock-fallback') {
+      msg.textContent = `⚠️ IA con análisis de respaldo (${ai.recommended_action || 'sin detalle exacto'}). Puedes editar la descripción y registrar manualmente.`;
+    } else {
+      msg.textContent = `✅ IA detectó: ${ai.fire_class && ai.fire_class !== 'none' ? 'Clase ' + ai.fire_class + ' · ' : ''}${ai.recommended_action || res.incident?.title || 'Incidente registrado'}`;
+      if (!$('#scanDesc').value.trim() && res.incident?.title) $('#scanDesc').value = res.incident.title;
+    }
+    scanAutoDesc = $('#scanDesc').value.trim();
+    await load(true);
+  } catch (err) {
+    scanRegistered = false;
+    msg.textContent = `⚠️ La IA no pudo analizar la imagen (${err.message || 'error'}). Puedes editar la descripción y pulsar "Enviar / Registrar" manualmente.`;
+  }
+}
+$('#btnScan').onclick = () => { $('#scanModal').classList.remove('hidden'); };
+$('#btnCloseScan').onclick = () => { stopScanCam(); $('#scanModal').classList.add('hidden'); };
+$('#btnScanCam').onclick = async () => {
+  try {
+    scanStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: { ideal: 'environment' } }, audio: false });
+    $('#scanVideo').srcObject = scanStream;
+    $('#scanVideo').classList.remove('hidden');
+    $('#scanPreview').classList.add('hidden');
+  } catch { toast('Sin cámara disponible; usa "Subir"'); }
+};
+$('#btnScanSnap').onclick = () => {
+  const v = $('#scanVideo');
+  if (!v.videoWidth) return toast('Primero abre la cámara o sube una imagen');
+  const sc = Math.min(1, 1280 / Math.max(v.videoWidth, v.videoHeight)), c = document.createElement('canvas');
+  c.width = v.videoWidth * sc; c.height = v.videoHeight * sc;
+  c.getContext('2d').drawImage(v, 0, 0, c.width, c.height);
+  setScanPhoto(c.toDataURL('image/jpeg', 0.72));
+};
+$('#scanFile').onchange = (ev) => {
+  const f = ev.target.files?.[0];
+  if (!f) return;
+  const r = new FileReader();
+  r.onload = () => setScanPhoto(r.result);
+  r.readAsDataURL(f);
+};
+$('#btnScanSend').onclick = async () => {
+  if (!scanPhoto) return toast('Primero toma o sube una foto');
+  const desc = $('#scanDesc').value.trim() || 'Incidente reportado desde panel de incendios';
+  if (scanRegistered && desc === scanAutoDesc) {
+    toast('✅ Incidente ya registrado por la IA');
+    scanPhoto = ''; scanRegistered = false; scanAutoDesc = '';
+    $('#scanPreview').classList.add('hidden'); $('#scanDesc').value = '';
+    $('#btnCloseScan').click();
+    return;
+  }
+  const btn = $('#btnScanSend'); btn.disabled = true;
+  try {
+    await api('/reports/incendio', {
+      method: 'POST',
+      body: JSON.stringify({ image: scanPhoto, description: desc, latitude: CFG.MAP_CENTER[0], longitude: CFG.MAP_CENTER[1] }),
+    });
+    toast('✅ Incidente registrado en el panel');
+    scanPhoto = ''; scanRegistered = false; scanAutoDesc = '';
+    $('#scanPreview').classList.add('hidden'); $('#scanDesc').value = '';
+    $('#btnCloseScan').click();
+    await load(true);
+  } catch (err) { toast(`❌ ${err.message}`); }
+  finally { btn.disabled = false; }
+};
 $('#btnSim').onclick = () => {
   const [la, ln] = CFG.MAP_CENTER, n = DB.length;
   DB.push({ id: 'i' + n, description: ['Humo denso en vivienda', 'Incendio de vehículo', 'Quema cerca de gasolinera'][n % 3], latitude: la + (Math.random() - .5) * .05, longitude: ln + (Math.random() - .5) * .05, created_at: new Date().toISOString(), status: 'PENDING', imageUrl: pic() });
@@ -325,6 +517,13 @@ $('#btnSim').onclick = () => {
 
 (async () => {
   if (DEMO) { me = await (await api('/reports/me')).json(); document.title += ' (DEMO)'; return showPanel(); }
+  const localTok = localStorage.getItem('ecocruz_token');
+  if (localTok) {
+    session = { access_token: localTok };
+    try { me = await (await api('/reports/me')).json(); } catch { me = null; }
+    if (me?.sections.includes('incendio')) return showPanel();
+    localStorage.removeItem('ecocruz_token'); session = null;
+  }
   if (sb) { const { data } = await sb.auth.getSession(); if (data.session) { session = data.session; try { me = await (await api('/reports/me')).json(); } catch {} if (me?.sections.includes('incendio')) return showPanel(); } }
   showLogin();
 })();

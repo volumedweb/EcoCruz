@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap">
 <style>
-  :root { --bg:#F4F1EA; --ink:#1F4F30; --mint:#5ACD5A; --sand:#E8E3D6; --muted:#6b7a70; --line:#E3DECF; }
+  :root { --bg:#F6F0E3; --card:#FCF8EE; --ink:#123B24; --forest:#0B2617; --mint:#22AE5C; --emerald:#178E48; --sand:#EBE3D0; --muted:#586B5E; --line:#DFD4BC; }
   * { box-sizing:border-box; margin:0; padding:0; font-family:'Ubuntu','Segoe UI',system-ui,Arial,sans-serif; }
   body { background:var(--bg); color:var(--ink); min-height:100vh; display:flex; flex-direction:column; }
   header { background:var(--bg); border-bottom:1px solid var(--line); padding:12px 24px; display:flex; align-items:center; gap:12px; }
@@ -16,38 +16,38 @@
   header .sp { flex:1; }
   .link { font-size:13px; color:var(--ink); text-decoration:none; background:var(--sand); border-radius:12px; padding:8px 14px; }
   .wrap { flex:1; display:flex; align-items:center; justify-content:center; padding:24px 16px; }
-  .card { background:#fff; border:1px solid var(--line); border-radius:24px; max-width:460px; width:100%; padding:26px; display:flex; flex-direction:column; gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:24px; max-width:460px; width:100%; padding:26px; display:flex; flex-direction:column; gap:14px; }
   h1 { font-size:21px; font-weight:500; }
   p.sub { font-size:13px; color:var(--muted); line-height:1.45; }
   .lbl { font-size:12px; font-weight:500; }
   .tiles { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
   .tile { background:var(--sand); border:1.5px solid transparent; border-radius:18px; padding:16px 4px 12px; font-size:14px; color:var(--ink); cursor:pointer; text-align:center; }
   .tile .ic { display:block; font-size:28px; line-height:1; margin-bottom:7px; }
-  .tile.on { background:#fff; border-color:var(--mint); }
-  .tile.on .ic { color:#2e9e3a; }
-  .dest { background:var(--ink); color:#fff; border-radius:16px; padding:11px 14px; font-size:13px; line-height:1.4; }
+  .tile.on { background:var(--card); border-color:var(--mint); }
+  .tile.on .ic { color:var(--emerald); }
+  .dest { background:var(--ink); color:#FCF8EE; border-radius:16px; padding:11px 14px; font-size:13px; line-height:1.4; }
   .dest b { display:block; font-size:15px; font-weight:500; }
   label { font-size:12px; font-weight:500; display:flex; flex-direction:column; gap:5px; }
-  input { padding:12px 14px; border:1px solid var(--line); border-radius:14px; font-size:14px; color:var(--ink); background:#fff; }
-  .send { border:0; background:var(--mint); color:var(--ink); padding:14px; border-radius:16px; font-size:16px; font-weight:500; cursor:pointer; width:100%; }
+  input { padding:12px 14px; border:1px solid var(--line); border-radius:14px; font-size:14px; color:var(--ink); background:var(--card); }
+  .send { border:0; background:var(--mint); color:#fff; padding:14px; border-radius:16px; font-size:16px; font-weight:500; cursor:pointer; width:100%; }
   .send:disabled { opacity:.6; cursor:wait; }
   .alt { border:0; background:var(--sand); color:var(--ink); padding:11px; border-radius:14px; font-size:13px; cursor:pointer; width:100%; }
   .foot { display:flex; justify-content:space-between; font-size:12px; }
   .foot a { color:var(--muted); }
-  #toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:var(--ink); color:#fff; padding:10px 16px; border-radius:12px; font-size:13px; z-index:9999; }
+  #toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:var(--forest); color:#FCF8EE; padding:10px 16px; border-radius:12px; font-size:13px; z-index:9999; }
   .hidden { display:none !important; }
   .card { box-shadow:var(--shadow-md); }
   .tile { min-height:88px; }
   .tile:hover { transform:translateY(-2px); box-shadow:var(--shadow-sm); }
-  .tile.on { box-shadow:0 0 0 4px rgba(90,205,90,.18); }
-  .send { min-height:50px; box-shadow:0 6px 16px rgba(90,205,90,.3); }
-  .send:hover:not(:disabled) { filter:brightness(.96); transform:translateY(-1px); }
-  .alt:hover { background:#dcd6c6; }
+  .tile.on { box-shadow:0 0 0 4px rgba(34,174,92,.2); }
+  .send { min-height:50px; box-shadow:var(--shadow-btn); }
+  .send:hover:not(:disabled) { background:var(--emerald); transform:translateY(-1px); }
+  .alt:hover { background:#e0d6be; }
   .foot a { color:var(--ink); }
   .side { display:none; }
   @media (min-width:900px) {
     .wrap { display:grid; grid-template-columns:minmax(0,1fr) 460px; gap:48px; max-width:1080px; width:100%; margin:0 auto; padding:40px 32px; align-items:center; }
-    .side { display:flex; flex-direction:column; gap:18px; padding:42px; min-height:520px; justify-content:center; color:#fff; border-radius:28px; background:radial-gradient(120% 140% at 100% 0%, #2a6340 0%, var(--forest) 58%); box-shadow:var(--shadow-md); }
+    .side { display:flex; flex-direction:column; gap:18px; padding:42px; min-height:520px; justify-content:center; color:#FCF8EE; border-radius:28px; background:radial-gradient(120% 140% at 100% 0%, #1d5735 0%, var(--forest) 58%); box-shadow:var(--shadow-md); }
     .side h2 { font-size:34px; line-height:1.1; font-weight:700; letter-spacing:-.8px; }
     .side h2 em { font-style:normal; color:var(--mint); }
     .side p { font-size:15px; line-height:1.55; color:#cfe0d2; max-width:40ch; }
@@ -129,18 +129,35 @@ paint();
 $('#loginForm').addEventListener('submit', async (e) => {
   e.preventDefault();
   const btn = $('#btnSubmit'); btn.disabled = true;
+  const email = $('#email').value.trim(), password = $('#password').value;
   try {
-    if (!sb) throw new Error('Falta configurar Supabase en config.js');
-    const { data, error } = await sb.auth.signInWithPassword({ email: $('#email').value.trim(), password: $('#password').value });
-    if (error) throw new Error(error.message === 'Invalid login credentials' ? 'Correo o contraseña incorrectos' : error.message);
-    const res = await fetch(CFG.API_URL + '/reports/me', { headers: { Authorization: `Bearer ${data.session.access_token}` } });
+    let token = '';
+    try {
+      const lr = await fetch(CFG.API_URL + '/api/auth/login', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, password }),
+      });
+      if (lr.ok) {
+        const ld = await lr.json();
+        token = ld.access_token || '';
+        if (token) localStorage.setItem('ecocruz_token', token);
+      }
+    } catch {}
+    if (!token) {
+      if (!sb) throw new Error('Correo o contraseña incorrectos');
+      const { data, error } = await sb.auth.signInWithPassword({ email, password });
+      if (error) throw new Error(error.message === 'Invalid login credentials' ? 'Correo o contraseña incorrectos' : error.message);
+      token = data.session.access_token;
+    }
+    const res = await fetch(CFG.API_URL + '/reports/me', { headers: { Authorization: `Bearer ${token}` } });
     const me = res.ok ? await res.json() : null;
     const c = CATS[cat];
-    if (!me || !me.role) { await sb.auth.signOut(); throw new Error('Esta cuenta no es de una institución. Si eres ciudadano, entra desde la app.'); }
+    if (!me || !me.role) { localStorage.removeItem('ecocruz_token'); await sb?.auth.signOut(); throw new Error('Esta cuenta no es de una institución. Si eres ciudadano, entra desde la app.'); }
     if (me.role === 'ADMIN') { location.href = 'admin.html'; return; }
     if (me.role !== c.role) {
       const own = Object.values(CATS).find((x) => x.role === me.role);
-      await sb.auth.signOut();
+      localStorage.removeItem('ecocruz_token');
+      await sb?.auth.signOut();
       throw new Error(`Esta cuenta es de ${own ? own.who : me.role}. Elige la problemática ${own ? own.label : ''} para entrar.`.replace(/ \.$/, '.'));
     }
     location.href = c.page;

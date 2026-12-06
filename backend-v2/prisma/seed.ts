@@ -397,6 +397,42 @@ async function seedHydrants() {
     }));
   }
 
+  const saguapacDocCandidates = [
+    path.resolve(__dirname, '../../docs/hidrantes/hidrantes_saguapac.json'),
+    path.resolve(process.cwd(), '../docs/hidrantes/hidrantes_saguapac.json'),
+    path.resolve(process.cwd(), 'docs/hidrantes/hidrantes_saguapac.json'),
+  ];
+  const saguapacDocPath = saguapacDocCandidates.find((p) => fs.existsSync(p));
+  if (saguapacDocPath) {
+    const rawSaguapac = JSON.parse(fs.readFileSync(saguapacDocPath, 'utf-8')) as Array<{
+      id: number | string;
+      uso?: string;
+      tipoId?: string;
+      tipo?: string;
+      ubicacion?: string;
+      position?: { lat?: number; lng?: number };
+    }>;
+    for (const h of rawSaguapac) {
+      const lat = Number(h.position?.lat);
+      const lng = Number(h.position?.lng);
+      if (!Number.isFinite(lat) || !Number.isFinite(lng)) continue;
+      const isSub = h.tipoId === 'SUB' || /sub/i.test(h.tipo || '');
+      hydrantsToSeed.push({
+        code: `SAGUAPAC-${isSub ? 'SUB' : 'COL'}-${h.id}`,
+        hydrantType: isSub ? HydrantType.subterraneo : HydrantType.columna,
+        latitude: lat,
+        longitude: lng,
+        addressRef: String(h.ubicacion || '').trim() || 'Santa Cruz de la Sierra',
+        zoneName: 'Santa Cruz de la Sierra',
+        waterUtility: WaterUtility.SAGUAPAC,
+        operationalStatus: HydrantOperationalStatus.operational,
+        flowRateLpm: null,
+        verifiedByRole: 'saguapac_app_dataset',
+        source: 'saguapac_app_dataset_2026_12',
+      });
+    }
+  }
+
   if (hydrantsToSeed.length === 0) {
     console.warn('No hydrant seed files found; skipping hydrant bulk load.');
     return;

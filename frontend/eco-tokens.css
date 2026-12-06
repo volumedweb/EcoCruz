@@ -1,26 +1,28 @@
 /* EcoCruz · tokens de diseño compartidos por todas las vistas (portal, paneles, login, admin, operador).
-   Un solo lugar para colores, radios, sombras, foco y estados de carga/vacío. */
+   Paleta cremosa pastel cálida + verde esmeralda vivo + verde bosque profundo y sombras suaves difuminadas. */
 :root {
-  --bg:#F4F1EA; --ink:#1F4F30; --forest:#173B25; --mint:#5ACD5A; --emerald:#2e9e3a;
-  --sand:#E8E3D6; --muted:#5b6b61; --line:#E3DECF; --card:#fff;
-  --marfil:#F4F1EA; --marfil2:#E3DECF; --verde-osc:#1F4F30; --verde:#5ACD5A;
+  --bg:#F6F0E3; --card:#FCF8EE; --surface:#F8F3E6;
+  --ink:#123B24; --forest:#0B2617; --mint:#22AE5C; --emerald:#178E48; --mint-soft:#D8F3E3;
+  --sand:#EBE3D0; --muted:#586B5E; --line:#DFD4BC;
+  --marfil:var(--bg); --marfil2:var(--line); --verde-osc:var(--ink); --verde:var(--mint);
   /* semánticos: incendio / agua / basura / en atención */
   --c-fire:#dc2626; --c-fire-bg:#fde2e0;
   --c-water:#0284c7; --c-water-bg:#d9eefb;
   --c-waste:#16a34a; --c-waste-bg:#dcf3e4;
   --c-prog:#d98a1f; --c-prog-bg:#fdf0d5;
   --r-sm:12px; --r-md:18px; --r-lg:24px;
-  --shadow-sm:0 1px 2px rgba(31,79,48,.06), 0 2px 10px rgba(31,79,48,.05);
-  --shadow-md:0 8px 28px rgba(31,79,48,.12);
+  --shadow-sm:0 2px 10px rgba(18,59,36,.06), 0 1px 3px rgba(18,59,36,.04);
+  --shadow-md:0 12px 32px rgba(18,59,36,.11), 0 4px 12px rgba(18,59,36,.05);
+  --shadow-btn:0 6px 18px rgba(34,174,92,.28);
   --ease:cubic-bezier(.2,.7,.2,1);
 }
 html { -webkit-text-size-adjust:100%; }
 img, svg, video { max-width:100%; }
-::selection { background:#cdeccb; }
+::selection { background:var(--mint-soft); color:var(--forest); }
 
 /* Foco visible y accesible */
 :focus-visible { outline:3px solid var(--emerald); outline-offset:2px; border-radius:8px; }
-input:focus-visible, select:focus-visible, textarea:focus-visible { outline:none; border-color:var(--mint) !important; box-shadow:0 0 0 3px rgba(90,205,90,.28); }
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline:none; border-color:var(--mint) !important; box-shadow:0 0 0 3px rgba(34,174,92,.22); }
 
 /* Transiciones suaves */
 button, .btn, a, .tile, .opt, .card, .stat, input, select, textarea { transition:background-color .18s var(--ease), border-color .18s var(--ease), box-shadow .18s var(--ease), transform .18s var(--ease), color .18s var(--ease), opacity .18s var(--ease); }
@@ -34,12 +36,12 @@ button:not(:disabled):active { transform:scale(.98); }
 @keyframes eco-pulse { 0%,100% { opacity:.55; } 50% { opacity:1; } }
 .loading { display:flex; align-items:center; justify-content:center; gap:10px; padding:22px 12px; color:var(--muted); font-size:13px; }
 .loading::before { content:''; width:18px; height:18px; border-radius:50%; border:2.5px solid var(--line); border-top-color:var(--emerald); animation:eco-spin .8s linear infinite; }
-.skeleton { border-radius:14px; background:linear-gradient(90deg,#efebe0,#f7f4ec,#efebe0); background-size:200% 100%; animation:eco-pulse 1.4s ease-in-out infinite; min-height:64px; }
+.skeleton { border-radius:14px; background:linear-gradient(90deg,#efe9d8,#fbf7ec,#efe9d8); background-size:200% 100%; animation:eco-pulse 1.4s ease-in-out infinite; min-height:64px; }
 
 /* Estado vacío */
-.empty-state { display:flex; flex-direction:column; align-items:center; gap:6px; text-align:center; padding:30px 18px; color:var(--muted); font-size:13px; line-height:1.45; border:1.5px dashed var(--line); border-radius:var(--r-md); background:#fff; }
+.empty-state { display:flex; flex-direction:column; align-items:center; gap:6px; text-align:center; padding:30px 18px; color:var(--muted); font-size:13px; line-height:1.45; border:1.5px dashed var(--line); border-radius:var(--r-md); background:var(--card); box-shadow:var(--shadow-sm); }
 .empty-state b { color:var(--ink); font-size:15px; font-weight:500; }
-.empty-state svg { width:30px; height:30px; color:var(--emerald); opacity:.8; }
+.empty-state svg { width:30px; height:30px; color:var(--emerald); opacity:.85; }
 
 /* Aviso (toast) */
 #toast { border-left:5px solid var(--mint); box-shadow:var(--shadow-md); max-width:min(92vw,520px); line-height:1.4; }
